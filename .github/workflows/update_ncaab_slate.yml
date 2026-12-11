@@ -1,0 +1,38 @@
+name: NCAAB Scout — Auto-Update Slate
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 10:30 AM CST (16:30 UTC) Daily Multi-Day Slate Sync
+    - cron: '30 16 * * *'
+    # 5:00 PM CST (23:00 UTC) Evening Tipoff Refresh
+    - cron: '0 23 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update-ncaab-slate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Requests
+        run: pip install requests
+
+      - name: Generate 7-Day NCAAB Slate (Dec 11 – Dec 17)
+        run: python generate_ncaab_slate.py --days 7 --out today_slate.json
+
+      - name: Commit & Push Updated today_slate.json
+        run: |
+          git config user.name "NCAAB Scout Bot"
+          git config user.email "bot@ncaabscout.local"
+          git add today_slate.json
+          git diff --staged --quiet || git commit -m "Auto-update NCAAB today_slate.json"
+          git push
