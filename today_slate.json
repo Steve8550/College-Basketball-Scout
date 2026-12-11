@@ -1,14 +1,14 @@
 {
-  "slate_date": "Thu, Dec 10, 2026 (Multi-Sport Slate)",
-  "generated_at": "2026-12-10T22:41:00-06:00",
+  "slate_date": "Fri, Dec 11, 2026 (Multi-Sport Slate)",
+  "generated_at": "2026-12-11T13:08:00-06:00",
   "rules_version": "4.0",
   "foul_limit": 5,
   "live_games_active": false,
   "games": [
     {
-      "game_id": "WASH_ILL_2026-12-10",
-      "date": "2026-12-10",
-      "date_label": "Thu, Dec 10",
+      "game_id": "WASH_ILL_2026-12-11",
+      "date": "2026-12-11",
+      "date_label": "Fri, Dec 11",
       "status": "Scheduled",
       "matchup": "WASH @ ILL",
       "sport": "NCAAB",
@@ -44,58 +44,19 @@
         "away_1h": 34,
         "home_1h": 41
       }
-    },
-    {
-      "game_id": "CHI_ORL_2026-12-10",
-      "date": "2026-12-10",
-      "date_label": "Thu, Dec 10",
-      "status": "Scheduled",
-      "matchup": "CHI @ ORL",
-      "sport": "NBA",
-      "conference": "NBA",
-      "away": {
-        "abbr": "CHI",
-        "name": "Chicago Bulls",
-        "record": "",
-        "pace": 98.1,
-        "ortg": 114.3,
-        "drtg": 114.3,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "ORL",
-        "name": "Orlando Magic",
-        "record": "",
-        "pace": 98.1,
-        "ortg": 114.3,
-        "drtg": 114.3,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "6:00 PM CST",
-      "venue": "Orlando Arena",
-      "spread": "TBD",
-      "total": 225.0,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 50,
-        "home_1h": 50
-      }
     }
   ],
   "players": [
     {
-      "id": "stojakovic_ill_2026-12-10",
+      "id": "stojakovic_ill_2026-12-11",
       "name": "Andrej Stojakovic",
       "team": "ILL",
       "opp": "WASH",
       "sport": "NCAAB",
       "conference": "Big Ten",
-      "game_id": "WASH_ILL_2026-12-10",
-      "date": "2026-12-10",
-      "date_label": "Thu, Dec 10",
+      "game_id": "WASH_ILL_2026-12-11",
+      "date": "2026-12-11",
+      "date_label": "Fri, Dec 11",
       "pos": "G/F",
       "venue": "Home",
       "step0_trigger": "0A Starter + 0B Primary Perimeter Scorer",
