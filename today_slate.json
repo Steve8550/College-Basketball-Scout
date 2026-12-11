@@ -1,108 +1,1891 @@
 {
-  "slate_date": "Fri, Dec 11, 2026 (Multi-Sport Slate)",
-  "generated_at": "2026-12-11T13:08:00-06:00",
+  "slate_date": "Dec 11 \u2013 Dec 17, 2026 (Auto NCAAB Slate)",
+  "generated_at": "2026-12-11T15:00:43.125050-06:00",
   "rules_version": "4.0",
+  "sport": "NCAAB",
   "foul_limit": 5,
   "live_games_active": false,
   "games": [
     {
-      "game_id": "WASH_ILL_2026-12-11",
+      "game_id": "TENN_PUR_2026-12-11",
       "date": "2026-12-11",
       "date_label": "Fri, Dec 11",
       "status": "Scheduled",
-      "matchup": "WASH @ ILL",
+      "matchup": "TENN @ PUR",
+      "sport": "NCAAB",
+      "conference": "7",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
+        "record": "8-2",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "PUR",
+        "name": "Purdue Boilermakers",
+        "record": "5-6",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "Mackey Arena",
+      "spread": "TENN -2.5",
+      "total": 136.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "GT_FLA_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "GT @ FLA",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "GT",
+        "name": "Georgia Tech Yellow Jackets",
+        "record": "7-4",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "FLA",
+        "name": "Florida Gators",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "11:00 AM CST",
+      "venue": "Kia Center",
+      "spread": "FLA -23.5",
+      "total": 156.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "UCF_IU_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "UCF @ IU",
+      "sport": "NCAAB",
+      "conference": "7",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "UCF",
+        "name": "UCF Knights",
+        "record": "7-3",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "IU",
+        "name": "Indiana Hoosiers",
+        "record": "11-0",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "11:00 AM CST",
+      "venue": "Simon Skjodt Assembly Hall",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "PSU_ILL_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "PSU @ ILL",
       "sport": "NCAAB",
       "conference": "Big Ten",
       "foul_limit": 5,
       "away": {
-        "abbr": "WASH",
-        "name": "Washington Huskies",
-        "record": "6-3",
+        "abbr": "PSU",
+        "name": "Penn State Nittany Lions",
+        "record": "7-3",
         "pace": 69.5,
-        "ortg": 114.9,
-        "drtg": 102.8,
-        "rest_days": 2,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
         "b2b": false
       },
       "home": {
         "abbr": "ILL",
         "name": "Illinois Fighting Illini",
-        "record": "7-1",
-        "pace": 71.2,
-        "ortg": 118.4,
-        "drtg": 98.5,
-        "rest_days": 2,
+        "record": "9-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
         "b2b": false
       },
-      "tipoff_cst": "7:00 PM CST",
+      "tipoff_cst": "1:00 PM CST",
       "venue": "State Farm Center",
-      "spread": "ILL -8.5",
-      "total": 152.5,
+      "spread": "TBD",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
         "away_1h": 34,
-        "home_1h": 41
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "MRMK_MSU_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "MRMK @ MSU",
+      "sport": "NCAAB",
+      "conference": "7",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "MRMK",
+        "name": "Merrimack Warriors",
+        "record": "4-7",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "MSU",
+        "name": "Michigan State Spartans",
+        "record": "9-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "1:00 PM CST",
+      "venue": "Breslin Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "WGA_VAN_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "WGA @ VAN",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "WGA",
+        "name": "West Georgia Wolves",
+        "record": "4-6",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
+        "record": "10-0",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "1:00 PM CST",
+      "venue": "Memorial Gymnasium (TN)",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "ULM_MISS_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "ULM @ MISS",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "ULM",
+        "name": "UL Monroe Warhawks",
+        "record": "2-10",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "record": "8-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "1:00 PM CST",
+      "venue": "Landers Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "TNTC_ARIZ_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "TNTC @ ARIZ",
+      "sport": "NCAAB",
+      "conference": "8",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "TNTC",
+        "name": "Tennessee Tech Golden Eagles",
+        "record": "10-2",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "ARIZ",
+        "name": "Arizona Wildcats",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "1:30 PM CST",
+      "venue": "McKale Center at ALKEME Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "SJU_ALA_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "SJU @ ALA",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "SJU",
+        "name": "St. John's Red Storm",
+        "record": "10-1",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "ALA",
+        "name": "Alabama Crimson Tide",
+        "record": "6-4",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "2:30 PM CST",
+      "venue": "Legacy Arena at BJCC",
+      "spread": "SJU -4.5",
+      "total": 172.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "LOU_UK_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "LOU @ UK",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "record": "7-3",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
+        "record": "7-3",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "3:00 PM CST",
+      "venue": "Rupp Arena",
+      "spread": "LOU -1.5",
+      "total": 155.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "CSUF_BYU_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "CSUF @ BYU",
+      "sport": "NCAAB",
+      "conference": "8",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "CSUF",
+        "name": "Cal State Fullerton Titans",
+        "record": "6-3",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "BYU",
+        "name": "BYU Cougars",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "3:30 PM CST",
+      "venue": "Marriott Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "MIA_TEX_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "MIA @ TEX",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
+        "record": "9-2",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "record": "10-0",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "4:30 PM CST",
+      "venue": "Toyota Center (Houston)",
+      "spread": "TEX -1.5",
+      "total": 153.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "MIZ_NEB_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "MIZ @ NEB",
+      "sport": "NCAAB",
+      "conference": "7",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "MIZ",
+        "name": "Missouri Tigers",
+        "record": "7-3",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "NEB",
+        "name": "Nebraska Cornhuskers",
+        "record": "9-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "T-Mobile Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "KU_CONN_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "KU @ CONN",
+      "sport": "NCAAB",
+      "conference": "4",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "KU",
+        "name": "Kansas Jayhawks",
+        "record": "9-1",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "record": "6-3",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "M&T Bank Center at Gampel Pavilion",
+      "spread": "CONN -1.5",
+      "total": 149.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "WIN_USU_2026-12-12",
+      "date": "2026-12-12",
+      "date_label": "Sat, Dec 12",
+      "status": "Scheduled",
+      "matchup": "WIN @ USU",
+      "sport": "NCAAB",
+      "conference": "21",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "WIN",
+        "name": "Winthrop Eagles",
+        "record": "3-8",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "USU",
+        "name": "Utah State Aggies",
+        "record": "9-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "9:00 PM CST",
+      "venue": "Dee Glen Smith Spectrum",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "WCU_UVA_2026-12-13",
+      "date": "2026-12-13",
+      "date_label": "Sun, Dec 13",
+      "status": "Scheduled",
+      "matchup": "WCU @ UVA",
+      "sport": "NCAAB",
+      "conference": "2",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "WCU",
+        "name": "Western Carolina Catamounts",
+        "record": "6-5",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "UVA",
+        "name": "Virginia Cavaliers",
+        "record": "10-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "11:00 AM CST",
+      "venue": "John Paul Jones Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "USC_TTU_2026-12-13",
+      "date": "2026-12-13",
+      "date_label": "Sun, Dec 13",
+      "status": "Scheduled",
+      "matchup": "USC @ TTU",
+      "sport": "NCAAB",
+      "conference": "8",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "record": "10-1",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "TTU",
+        "name": "Texas Tech Red Raiders",
+        "record": "8-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "1:00 PM CST",
+      "venue": "Ariat Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "LSU_HOU_2026-12-13",
+      "date": "2026-12-13",
+      "date_label": "Sun, Dec 13",
+      "status": "Scheduled",
+      "matchup": "LSU @ HOU",
+      "sport": "NCAAB",
+      "conference": "8",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "record": "10-0",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "HOU",
+        "name": "Houston Cougars",
+        "record": "11-0",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "2:30 PM CST",
+      "venue": "Toyota Center (Houston)",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "UCLA_WASH_2026-12-13",
+      "date": "2026-12-13",
+      "date_label": "Sun, Dec 13",
+      "status": "Scheduled",
+      "matchup": "UCLA @ WASH",
+      "sport": "NCAAB",
+      "conference": "Big Ten",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
+        "record": "9-1",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "record": "7-4",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "Alaska Airlines Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "QUC_SHU_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "QUC @ SHU",
+      "sport": "NCAAB",
+      "conference": "13",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "QUC",
+        "name": "Queens University Royals",
+        "record": "5-7",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "SHU",
+        "name": "Sacred Heart Pioneers",
+        "record": "4-6",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "10:00 AM CST",
+      "venue": "William H. Pitt Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "JUS_NAU_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "JUS @ NAU",
+      "sport": "NCAAB",
+      "conference": "5",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "JUS",
+        "name": "Justice Lions",
+        "record": "",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "NAU",
+        "name": "Northern Arizona Lumberjacks",
+        "record": "4-6",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "11:00 AM CST",
+      "venue": "Rolle Activity Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "MTAL_MERC_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "MTAL @ MERC",
+      "sport": "NCAAB",
+      "conference": "19",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "MTAL",
+        "name": "Mount Aloysius Mounties",
+        "record": "",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "MERC",
+        "name": "Mercyhurst Lakers",
+        "record": "6-6",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "11:00 AM CST",
+      "venue": "Mercyhurst Athletic Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "TOW_HOW_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "TOW @ HOW",
+      "sport": "NCAAB",
+      "conference": "16",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "TOW",
+        "name": "Towson Tigers",
+        "record": "6-4",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "HOW",
+        "name": "Howard Bison",
+        "record": "6-5",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Burr Gymnasium",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "NWST_UTM_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "NWST @ UTM",
+      "sport": "NCAAB",
+      "conference": "20",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "NWST",
+        "name": "Northwestern State Demons",
+        "record": "4-6",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "UTM",
+        "name": "UT Martin Skyhawks",
+        "record": "8-4",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Kathleen and Tom Elam Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "STET_CIN_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "STET @ CIN",
+      "sport": "NCAAB",
+      "conference": "8",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "STET",
+        "name": "Stetson Hatters",
+        "record": "3-7",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "record": "9-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Fifth Third Arena (OH)",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "COFC_BEL_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "COFC @ BEL",
+      "sport": "NCAAB",
+      "conference": "18",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "COFC",
+        "name": "Charleston Cougars",
+        "record": "7-4",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "BEL",
+        "name": "Belmont Bruins",
+        "record": "7-4",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:30 PM CST",
+      "venue": "Curb Event Center Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "CAMR_WICH_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "CAMR @ WICH",
+      "sport": "NCAAB",
+      "conference": "62",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "CAMR",
+        "name": "Cameron Aggies",
+        "record": "",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "WICH",
+        "name": "Wichita State Shockers",
+        "record": "9-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:30 PM CST",
+      "venue": "Charles Koch Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "TUSK_USM_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "TUSK @ USM",
+      "sport": "NCAAB",
+      "conference": "27",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "TUSK",
+        "name": "Tuskegee Golden Tigers",
+        "record": "",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "USM",
+        "name": "Southern Miss Golden Eagles",
+        "record": "5-7",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "Reed Green Coliseum",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "BVU_SDST_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "BVU @ SDST",
+      "sport": "NCAAB",
+      "conference": "49",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "BVU",
+        "name": "Buena Vista Beavers",
+        "record": "",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "SDST",
+        "name": "South Dakota State Jackrabbits",
+        "record": "7-4",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "First Bank & Trust Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "WIN_WYO_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "WIN @ WYO",
+      "sport": "NCAAB",
+      "conference": "44",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "WIN",
+        "name": "Winthrop Eagles",
+        "record": "3-8",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "WYO",
+        "name": "Wyoming Cowboys",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:30 PM CST",
+      "venue": "Arena-Auditorium",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "DEN_UTU_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "DEN @ UTU",
+      "sport": "NCAAB",
+      "conference": "5",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "DEN",
+        "name": "Denver Pioneers",
+        "record": "4-8",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "UTU",
+        "name": "Utah Tech Trailblazers",
+        "record": "5-6",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "8:00 PM CST",
+      "venue": "Burns Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "SCU_MCN_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "SCU @ MCN",
+      "sport": "NCAAB",
+      "conference": "25",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "SCU",
+        "name": "Santa Clara Broncos",
+        "record": "8-3",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "MCN",
+        "name": "McNeese Cowboys",
+        "record": "7-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "8:00 PM CST",
+      "venue": "Lee's Family Forum",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "CBU_UCD_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "CBU @ UCD",
+      "sport": "NCAAB",
+      "conference": "44",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "CBU",
+        "name": "California Baptist Lancers",
+        "record": "5-5",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "UCD",
+        "name": "UC Davis Aggies",
+        "record": "6-4",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "8:00 PM CST",
+      "venue": "University Credit Union Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "ASU_ORST_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "ASU @ ORST",
+      "sport": "NCAAB",
+      "conference": "21",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "ASU",
+        "name": "Arizona State Sun Devils",
+        "record": "8-2",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "ORST",
+        "name": "Oregon State Beavers",
+        "record": "10-0",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "9:00 PM CST",
+      "venue": "Gill Coliseum",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "UNCO_STAN_2026-12-14",
+      "date": "2026-12-14",
+      "date_label": "Mon, Dec 14",
+      "status": "Scheduled",
+      "matchup": "UNCO @ STAN",
+      "sport": "NCAAB",
+      "conference": "2",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "UNCO",
+        "name": "Northern Colorado Bears",
+        "record": "6-5",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "STAN",
+        "name": "Stanford Cardinal",
+        "record": "7-4",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "9:00 PM CST",
+      "venue": "Maples Pavilion",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "CAM_DUKE_2026-12-15",
+      "date": "2026-12-15",
+      "date_label": "Tue, Dec 15",
+      "status": "Scheduled",
+      "matchup": "CAM @ DUKE",
+      "sport": "NCAAB",
+      "conference": "2",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "CAM",
+        "name": "Campbell Fighting Camels",
+        "record": "4-6",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Cameron Indoor Stadium",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "DSU_CONN_2026-12-15",
+      "date": "2026-12-15",
+      "date_label": "Tue, Dec 15",
+      "status": "Scheduled",
+      "matchup": "DSU @ CONN",
+      "sport": "NCAAB",
+      "conference": "4",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "DSU",
+        "name": "Delaware State Hornets",
+        "record": "4-7",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "record": "6-3",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "PeoplesBank Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "YSU_MISS_2026-12-15",
+      "date": "2026-12-15",
+      "date_label": "Tue, Dec 15",
+      "status": "Scheduled",
+      "matchup": "YSU @ MISS",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "YSU",
+        "name": "Youngstown State Penguins",
+        "record": "6-4",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "record": "8-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "DREX_PITT_2026-12-15",
+      "date": "2026-12-15",
+      "date_label": "Tue, Dec 15",
+      "status": "Scheduled",
+      "matchup": "DREX @ PITT",
+      "sport": "NCAAB",
+      "conference": "2",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "DREX",
+        "name": "Drexel Dragons",
+        "record": "4-5",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "PITT",
+        "name": "Pittsburgh Panthers",
+        "record": "10-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Petersen Events Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "UIW_TTU_2026-12-15",
+      "date": "2026-12-15",
+      "date_label": "Tue, Dec 15",
+      "status": "Scheduled",
+      "matchup": "UIW @ TTU",
+      "sport": "NCAAB",
+      "conference": "8",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "UIW",
+        "name": "Incarnate Word Cardinals",
+        "record": "1-10",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "TTU",
+        "name": "Texas Tech Red Raiders",
+        "record": "8-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:30 PM CST",
+      "venue": "United Supermarkets Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "WEB_BYU_2026-12-15",
+      "date": "2026-12-15",
+      "date_label": "Tue, Dec 15",
+      "status": "Scheduled",
+      "matchup": "WEB @ BYU",
+      "sport": "NCAAB",
+      "conference": "8",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "WEB",
+        "name": "Weber State Wildcats",
+        "record": "4-7",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "BYU",
+        "name": "BYU Cougars",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "8:00 PM CST",
+      "venue": "Marriott Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "ALCN_MIA_2026-12-16",
+      "date": "2026-12-16",
+      "date_label": "Wed, Dec 16",
+      "status": "Scheduled",
+      "matchup": "ALCN @ MIA",
+      "sport": "NCAAB",
+      "conference": "2",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "ALCN",
+        "name": "Alcorn State Braves",
+        "record": "0-10",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
+        "record": "9-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Watsco Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "MORE_TENN_2026-12-16",
+      "date": "2026-12-16",
+      "date_label": "Wed, Dec 16",
+      "status": "Scheduled",
+      "matchup": "MORE @ TENN",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "MORE",
+        "name": "Morehead State Eagles",
+        "record": "4-7",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "Food City Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "MEM_TEX_2026-12-16",
+      "date": "2026-12-16",
+      "date_label": "Wed, Dec 16",
+      "status": "Scheduled",
+      "matchup": "MEM @ TEX",
+      "sport": "NCAAB",
+      "conference": "23",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "MEM",
+        "name": "Memphis Tigers",
+        "record": "7-3",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "record": "10-0",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "8:00 PM CST",
+      "venue": "Moody Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "LIU_LOU_2026-12-16",
+      "date": "2026-12-16",
+      "date_label": "Wed, Dec 16",
+      "status": "Scheduled",
+      "matchup": "LIU @ LOU",
+      "sport": "NCAAB",
+      "conference": "2",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "LIU",
+        "name": "Long Island University Sharks",
+        "record": "1-10",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "record": "7-3",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "8:00 PM CST",
+      "venue": "KFC Yum! Center",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "MSM_NEB_2026-12-17",
+      "date": "2026-12-17",
+      "date_label": "Thu, Dec 17",
+      "status": "Scheduled",
+      "matchup": "MSM @ NEB",
+      "sport": "NCAAB",
+      "conference": "7",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "MSM",
+        "name": "Mount St. Mary's Mountaineers",
+        "record": "3-7",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "NEB",
+        "name": "Nebraska Cornhuskers",
+        "record": "9-1",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Pinnacle Bank Arena",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
+      }
+    },
+    {
+      "game_id": "GRAM_DUKE_2026-12-17",
+      "date": "2026-12-17",
+      "date_label": "Thu, Dec 17",
+      "status": "Scheduled",
+      "matchup": "GRAM @ DUKE",
+      "sport": "NCAAB",
+      "conference": "2",
+      "foul_limit": 5,
+      "away": {
+        "abbr": "GRAM",
+        "name": "Grambling Tigers",
+        "record": "5-5",
+        "pace": 69.5,
+        "ortg": 112.0,
+        "drtg": 104.0,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
+        "record": "8-2",
+        "pace": 69.8,
+        "ortg": 113.0,
+        "drtg": 103.5,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "Cameron Indoor Stadium",
+      "spread": "TBD",
+      "total": 144.5,
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "away_1h": 34,
+        "home_1h": 35
       }
     }
   ],
-  "players": [
-    {
-      "id": "stojakovic_ill_2026-12-11",
-      "name": "Andrej Stojakovic",
-      "team": "ILL",
-      "opp": "WASH",
-      "sport": "NCAAB",
-      "conference": "Big Ten",
-      "game_id": "WASH_ILL_2026-12-11",
-      "date": "2026-12-11",
-      "date_label": "Fri, Dec 11",
-      "pos": "G/F",
-      "venue": "Home",
-      "step0_trigger": "0A Starter + 0B Primary Perimeter Scorer",
-      "mpg": 33.2,
-      "pf": 2.0,
-      "usg": 28.4,
-      "opp_drtg": 102.8,
-      "proj_pace": 70.4,
-      "opportunity": {
-        "reb_chances": 8.4,
-        "pot_ast": 5.8
-      },
-      "markets": {
-        "PTS": {
-          "line": 21.5,
-          "odds": "-115",
-          "side": "OVER",
-          "best_book": "DK",
-          "best_over_line": 21.5,
-          "best_over_odds": "-115",
-          "best_over_book": "DK",
-          "best_under_line": 21.5,
-          "best_under_odds": "-105",
-          "best_under_book": "HRB",
-          "l5": 24.0,
-          "l10": 23.5,
-          "l20": 23.5,
-          "h2h": 22.0,
-          "szn": 23.5,
-          "venue_avg": 24.2,
-          "wo_star": 24.2,
-          "l10_logs": [22, 25, 19, 24, 26, 23, 21, 27, 22, 22],
-          "l10_labels": ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G10"]
-        }
-      },
-      "halftime_1h": {
-        "MIN": 16,
-        "PF": 1,
-        "PTS": 12,
-        "REB": 3,
-        "AST": 2,
-        "3PM": 2,
-        "live_lines": {
-          "PTS": 22.5
-        }
-      }
-    }
-  ]
+  "players": []
 }
