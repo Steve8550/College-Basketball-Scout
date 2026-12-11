@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 11 \u2013 Dec 17, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-11T15:25:34.791744-06:00",
+  "generated_at": "2026-12-11T16:22:42.408040-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -38,7 +38,7 @@
       "tipoff_cst": "7:00 PM CST",
       "venue": "Mackey Arena",
       "spread": "TENN -2.5",
-      "total": 136.5,
+      "total": 137.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -78,7 +78,7 @@
       "tipoff_cst": "11:00 AM CST",
       "venue": "Kia Center",
       "spread": "FLA -23.5",
-      "total": 156.5,
+      "total": 155.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -357,7 +357,7 @@
       },
       "tipoff_cst": "2:30 PM CST",
       "venue": "Legacy Arena at BJCC",
-      "spread": "SJU -3.5",
+      "spread": "SJU -4.5",
       "total": 172.5,
       "halftime": {
         "is_live": false,
@@ -557,8 +557,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "M&T Bank Center at Gampel Pavilion",
-      "spread": "CONN -1.5",
-      "total": 149.5,
+      "spread": "CONN -2.5",
+      "total": 148.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
