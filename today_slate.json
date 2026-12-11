@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 11 \u2013 Dec 17, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-11T16:49:35.702064-06:00",
+  "generated_at": "2026-12-11T17:58:19.330817-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -37,7 +37,7 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Mackey Arena",
-      "spread": "TENN -2.5",
+      "spread": "TENN -3.5",
       "total": 137.5,
       "halftime": {
         "is_live": false,
@@ -237,8 +237,8 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Memorial Gymnasium (TN)",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "VAN -42.5",
+      "total": 156.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -277,7 +277,7 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Landers Center",
-      "spread": "MISS -30.5",
+      "spread": "MISS -31.5",
       "total": 150.5,
       "halftime": {
         "is_live": false,
@@ -398,7 +398,7 @@
       "tipoff_cst": "3:00 PM CST",
       "venue": "Rupp Arena",
       "spread": "LOU -1.5",
-      "total": 154.5,
+      "total": 153.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -437,7 +437,7 @@
       },
       "tipoff_cst": "3:30 PM CST",
       "venue": "Marriott Center",
-      "spread": "BYU -21.5",
+      "spread": "BYU -22.5",
       "total": 171.5,
       "halftime": {
         "is_live": false,
