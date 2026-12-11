@@ -244,10 +244,12 @@ def fetch_odds_api_ncaab_props(api_key: str) -> dict:
             if not o_resp.ok:
                 continue
             o_data = o_resp.json() or {}
-    books_present = [(b.get("key") or "").lower() for b in (o_data.get("bookmakers") or [])]
-        if books_present:
-            print(f"[INFO] Event {ev_id} returned books: {books_present}")
-        for bm in o_data.get("bookmakers") or []:
+            books_present = [
+                (b.get("key") or "").lower() for b in (o_data.get("bookmakers") or [])
+            ]
+            if books_present:
+                print(f"[INFO] Event {ev_id} returned books: {books_present}")
+            for bm in o_data.get("bookmakers") or []:
                 b_key = (bm.get("key") or "").lower()
                 if b_key not in ("draftkings", "hardrockbet"):
                     continue
@@ -274,7 +276,6 @@ def fetch_odds_api_ncaab_props(api_key: str) -> dict:
         except Exception:
             continue
     return prop_lookup
-
 
 def build_markets_for_player(p_name: str, base_line: float, odds_lookup: dict) -> dict:
     markets = {}
