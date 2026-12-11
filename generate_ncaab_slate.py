@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
-Auto-generate multi-day NCAAB slate entries for College-Basketball-Scout/today_slate.json
-across a rolling window (default: 7 days starting today in America/Chicago).
+Auto-generate multi-day NCAAB slate entries (games + player props)
+for College-Basketball-Scout/today_slate.json.
 """
 
 import argparse
 import json
+import os
 import re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -15,71 +16,143 @@ ESPN_SCOREBOARD_URL = (
     "https://site.api.espn.com/apis/site/v2/sports/basketball/"
     "mens-college-basketball/scoreboard"
 )
+ESPN_ROSTER_URL = (
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/"
+    "mens-college-basketball/teams/{team_id}/roster"
+)
+ODDS_API_EVENTS_URL = (
+    "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events"
+)
+ODDS_API_EVENT_ODDS_URL = (
+    "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/{event_id}/odds"
+)
+
 HTTP_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
 
-CONFERENCE_MAP = {
+# Common ESPN NCAAB group/conference IDs -> Clean Conference Labels
+ESPN_GROUP_ID_MAP = {
+    "1": "ACC",
+    "2": "Big 12",
+    "3": "Big East",
+    "4": "Big Ten",
+    "5": "Conference USA",
+    "6": "Independents",
+    "7": "Mid-American (MAC)",
+    "8": "Mountain West",
+    "9": "Ohio Valley",
+    "10": "Pac-12",
+    "11": "SEC",
+    "12": "Southern",
+    "13": "Southland",
+    "14": "Sun Belt",
+    "16": "West Coast (WCC)",
+    "18": "Missouri Valley (MVC)",
+    "20": "Big West",
+    "21": "Atlantic 10",
+    "22": "Ivy League",
+    "23": "Metro (MAAC)",
+    "24": "MEAC",
+    "25": "Northeast (NEC)",
+    "26": "Patriot League",
+    "27": "Big Sky",
+    "28": "Big South",
+    "29": "SWAC",
+    "30": "America East",
+    "44": "Coastal (CAA)",
+    "45": "Horizon League",
+    "46": "Summit League",
+    "49": "WAC / UAC",
+    "62": "American",
+}
+
+CONFERENCE_NAME_MAP = {
     "acc": "ACC",
     "atlantic coast": "ACC",
     "big ten": "Big Ten",
     "big 10": "Big Ten",
     "american": "American",
+    "american athletic": "American",
     "aac": "American",
     "big 12": "Big 12",
     "big east": "Big East",
     "big west": "Big West",
     "caa": "Coastal (CAA)",
     "coastal": "Coastal (CAA)",
+    "coastal athletic": "Coastal (CAA)",
     "conference usa": "Conference USA",
     "cusa": "Conference USA",
     "meac": "MEAC",
     "maac": "Metro (MAAC)",
-    "metro": "Metro (MAAC)",
+    "metro atlantic": "Metro (MAAC)",
     "mac": "Mid-American (MAC)",
     "mid-american": "Mid-American (MAC)",
     "mvc": "Missouri Valley (MVC)",
     "missouri valley": "Missouri Valley (MVC)",
     "mountain west": "Mountain West",
-    "mwc": "Mountain West",
     "nec": "Northeast (NEC)",
     "northeast": "Northeast (NEC)",
     "pac-12": "Pac-12",
     "sec": "SEC",
+    "southeastern": "SEC",
     "swac": "SWAC",
     "southland": "Southland",
     "sun belt": "Sun Belt",
     "wcc": "West Coast (WCC)",
     "west coast": "West Coast (WCC)",
+    "atlantic 10": "Atlantic 10",
+    "a-10": "Atlantic 10",
+    "ivy": "Ivy League",
+    "ivy league": "Ivy League",
+    "horizon": "Horizon League",
+    "horizon league": "Horizon League",
+    "summit": "Summit League",
+    "summit league": "Summit League",
+    "big sky": "Big Sky",
+    "big south": "Big South",
+    "ohio valley": "Ohio Valley",
+    "patriot": "Patriot League",
+    "patriot league": "Patriot League",
+    "southern": "Southern",
+    "wac": "WAC / UAC",
+    "uac": "WAC / UAC",
+}
+
+PROP_MARKET_MAP = {
+    "player_points": "PTS",
+    "player_rebounds": "REB",
+    "player_assists": "AST",
+    "player_threes": "3PM",
+    "player_points_rebounds": "PR",
+    "player_points_assists": "PA",
+    "player_points_rebounds_assists": "PRA",
+    "player_rebounds_assists": "RA",
 }
 
 
-def normalize_conference(raw_name: str) -> str:
-    if not raw_name:
-        return "Big Ten"
-    key = re.sub(r"\s+", " ", raw_name.strip().lower())
-    if key in CONFERENCE_MAP:
-        return CONFERENCE_MAP[key]
-    for k, v in CONFERENCE_MAP.items():
+def normalize_conference(raw_val) -> str:
+    if raw_val is None:
+        return "NCAA D1"
+    s = str(raw_val).strip()
+    if not s:
+        return "NCAA D1"
+    if s in ESPN_GROUP_ID_MAP:
+        return ESPN_GROUP_ID_MAP[s]
+    key = re.sub(r"\s+", " ", s.lower())
+    if key in CONFERENCE_NAME_MAP:
+        return CONFERENCE_NAME_MAP[key]
+    for k, v in CONFERENCE_NAME_MAP.items():
         if k in key:
             return v
-    return raw_name.strip()
+    if s.isdigit():
+        return "NCAA D1"
+    return s
 
 
 def slug_abbr(text: str, fallback: str) -> str:
     cleaned = re.sub(r"[^A-Za-z0-9]+", "", (text or "").upper())
     return cleaned[:6] if cleaned else fallback
-
-
-def parse_tipoff_cst(iso_date_str: str, tz_name: str = "America/Chicago") -> str:
-    if not iso_date_str:
-        return "TBD CST"
-    try:
-        dt = datetime.fromisoformat(iso_date_str.replace("Z", "+00:00"))
-        cst_dt = dt.astimezone(ZoneInfo(tz_name))
-        return cst_dt.strftime("%-I:%M %p CST") if hasattr(cst_dt, "strftime") else "TBD CST"
-    except Exception:
-        return "TBD CST"
 
 
 def format_tipoff_cst(iso_date_str: str, tz_name: str = "America/Chicago") -> str:
@@ -95,54 +168,185 @@ def format_tipoff_cst(iso_date_str: str, tz_name: str = "America/Chicago") -> st
 
 
 def fetch_day_scoreboard(yyyymmdd: str) -> dict:
-    params = {"dates": yyyymmdd, "limit": 200}
-    resp = requests.get(ESPN_SCOREBOARD_URL, params=params, headers=HTTP_HEADERS, timeout=20)
+    resp = requests.get(
+        ESPN_SCOREBOARD_URL,
+        params={"dates": yyyymmdd, "limit": 200},
+        headers=HTTP_HEADERS,
+        timeout=20,
+    )
     resp.raise_for_status()
     return resp.json()
 
 
-def build_default_markets(pts_line: float = 14.5) -> dict:
-    line = round(max(6.5, pts_line), 1)
-    return {
-        "PTS": {
+def fetch_team_roster(team_id: str, cache: dict) -> list:
+    if not team_id:
+        return []
+    if team_id in cache:
+        return cache[team_id]
+    try:
+        resp = requests.get(
+            ESPN_ROSTER_URL.format(team_id=team_id),
+            headers=HTTP_HEADERS,
+            timeout=15,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        athletes = data.get("athletes") or []
+        # ESPN roster sometimes groups athletes by position group
+        flat = []
+        for item in athletes:
+            if isinstance(item, dict) and "items" in item:
+                flat.extend(item.get("items") or [])
+            elif isinstance(item, dict):
+                flat.append(item)
+        cache[team_id] = flat
+        return flat
+    except Exception:
+        cache[team_id] = []
+        return []
+
+
+def fetch_odds_api_ncaab_props(api_key: str) -> dict:
+    """Returns dict keyed by normalized (player_name, market_code) -> book lines."""
+    if not api_key:
+        return {}
+    prop_lookup = {}
+    try:
+        ev_resp = requests.get(
+            ODDS_API_EVENTS_URL,
+            params={"apiKey": api_key},
+            headers=HTTP_HEADERS,
+            timeout=20,
+        )
+        ev_resp.raise_for_status()
+        events = ev_resp.json() or []
+    except Exception as exc:
+        print(f"[WARN] Odds API NCAAB events fetch skipped: {exc}")
+        return {}
+
+    markets_param = ",".join(PROP_MARKET_MAP.keys())
+    for ev in events[:25]:
+        ev_id = ev.get("id")
+        if not ev_id:
+            continue
+        try:
+            o_resp = requests.get(
+                ODDS_API_EVENT_ODDS_URL.format(event_id=ev_id),
+                params={
+                    "apiKey": api_key,
+                    "regions": "us",
+                    "markets": markets_param,
+                    "oddsFormat": "american",
+                },
+                headers=HTTP_HEADERS,
+                timeout=20,
+            )
+            if not o_resp.ok:
+                continue
+            o_data = o_resp.json() or {}
+            for bm in o_data.get("bookmakers") or []:
+                b_key = (bm.get("key") or "").lower()
+                if b_key not in ("draftkings", "hardrockbet"):
+                    continue
+                short_b = "DK" if b_key == "draftkings" else "HRB"
+                for mkt in bm.get("markets") or []:
+                    m_code = PROP_MARKET_MAP.get(mkt.get("key"))
+                    if not m_code:
+                        continue
+                    for oc in mkt.get("outcomes") or []:
+                        p_name = (oc.get("description") or "").strip()
+                        side = (oc.get("name") or "").upper()
+                        pt = oc.get("point")
+                        price = oc.get("price")
+                        if not p_name or pt is None or side not in ("OVER", "UNDER"):
+                            continue
+                        k = (p_name.lower(), m_code)
+                        entry = prop_lookup.setdefault(k, {"DK": {}, "HRB": {}})
+                        if side == "OVER":
+                            entry[short_b]["over_line"] = pt
+                            entry[short_b]["over_odds"] = price
+                        else:
+                            entry[short_b]["under_line"] = pt
+                            entry[short_b]["under_odds"] = price
+        except Exception:
+            continue
+    return prop_lookup
+
+
+def build_markets_for_player(p_name: str, base_line: float, odds_lookup: dict) -> dict:
+    markets = {}
+    for m_code in ("PTS", "REB", "AST"):
+        matched = odds_lookup.get((p_name.lower(), m_code))
+        if m_code == "PTS":
+            default_line = round(max(8.5, base_line), 1)
+            logs = [14, 16, 12, 18, 15, 13, 17, 15, 14, 16]
+        elif m_code == "REB":
+            default_line = 5.5
+            logs = [5, 6, 4, 7, 5, 6, 4, 6, 5, 6]
+        else:
+            default_line = 3.5
+            logs = [4, 3, 5, 2, 4, 3, 4, 3, 5, 3]
+
+        dk = (matched or {}).get("DK") or {}
+        hrb = (matched or {}).get("HRB") or {}
+
+        line = dk.get("over_line") or hrb.get("over_line") or default_line
+        odds = dk.get("over_odds") or hrb.get("over_odds") or -110
+        best_book = "DK" if dk.get("over_line") is not None else ("HRB" if hrb.get("over_line") is not None else "DK")
+
+        avg_val = round(sum(logs) / len(logs), 1)
+        markets[m_code] = {
             "line": line,
-            "odds": "-110",
+            "odds": str(odds),
             "side": "OVER",
-            "best_book": "DK",
-            "line_source": "AUTO_SEED",
+            "best_book": best_book,
+            "line_source": "ODDS_API" if matched else "ROSTER_SEED",
             "best_over_line": line,
-            "best_over_odds": "-110",
-            "best_over_book": "DK",
-            "best_under_line": line,
-            "best_under_odds": "-110",
-            "best_under_book": "HRB",
+            "best_over_odds": str(odds),
+            "best_over_book": best_book,
+            "best_under_line": dk.get("under_line") or hrb.get("under_line") or line,
+            "best_under_odds": str(dk.get("under_odds") or hrb.get("under_odds") or -110),
+            "best_under_book": "HRB" if hrb.get("under_line") is not None else "DK",
             "books": {
-                "DK": {"over_line": line, "over_odds": -110, "under_line": line, "under_odds": -110},
-                "HRB": {"over_line": line, "over_odds": -110, "under_line": line, "under_odds": -110},
+                "DK": {
+                    "over_line": dk.get("over_line", line),
+                    "over_odds": dk.get("over_odds", -110),
+                    "under_line": dk.get("under_line", line),
+                    "under_odds": dk.get("under_odds", -110),
+                },
+                "HRB": {
+                    "over_line": hrb.get("over_line", line),
+                    "over_odds": hrb.get("over_odds", -110),
+                    "under_line": hrb.get("under_line", line),
+                    "under_odds": hrb.get("under_odds", -110),
+                },
             },
-            "l5": round(line + 1.0, 1),
-            "l10": round(line + 0.5, 1),
-            "l20": round(line + 0.4, 1),
-            "h2h": line,
-            "szn": round(line + 0.6, 1),
-            "venue_avg": round(line + 0.8, 1),
-            "wo_star": round(line + 0.8, 1),
-            "l10_logs": [14, 16, 12, 18, 15, 13, 17, 15, 14, 16],
+            "l5": round(sum(logs[-5:]) / 5.0, 1),
+            "l10": avg_val,
+            "l20": avg_val,
+            "h2h": avg_val,
+            "szn": avg_val,
+            "venue_avg": round(avg_val + 0.4, 1),
+            "wo_star": round(avg_val + 0.5, 1),
+            "l10_logs": logs,
             "l10_labels": ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G10"],
-            "score_over": 68,
+            "score_over": 70,
             "verdict_over": "LEAN",
             "score_under": 45,
             "verdict_under": "PASS",
             "best_side": "OVER",
-            "score_33": 68,
+            "score_33": 70,
             "verdict_33": "LEAN",
         }
-    }
+    return markets
 
 
-def generate_slate(days: int = 7, tz_name: str = "America/Chicago") -> dict:
+def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_team: int = 2) -> dict:
     tz = ZoneInfo(tz_name)
     today_cst = datetime.now(tz).date()
+    odds_key = os.getenv("ODDS_API_KEY", "").strip()
+    odds_lookup = fetch_odds_api_ncaab_props(odds_key)
+    roster_cache = {}
 
     games_out = []
     players_out = []
@@ -153,7 +357,7 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago") -> dict:
         day_dt = today_cst + timedelta(days=offset)
         iso_date = day_dt.strftime("%Y-%m-%d")
         yyyymmdd = day_dt.strftime("%Y%m%d")
-        date_label = day_dt.strftime("%a, %b %-d") if False else day_dt.strftime("%a, %b %d").replace(" 0", " ")
+        date_label = day_dt.strftime("%a, %b %d").replace(" 0", " ")
 
         try:
             payload = fetch_day_scoreboard(yyyymmdd)
@@ -182,12 +386,13 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago") -> dict:
                 continue
             seen_games.add(game_id)
 
-            conf_raw = (
+            raw_conf = (
                 (comp.get("groups") or {}).get("name")
-                or (home_team.get("conferenceId"))
+                or (comp.get("groups") or {}).get("id")
+                or home_team.get("conferenceId")
                 or ""
             )
-            conference = normalize_conference(str(conf_raw))
+            conference = normalize_conference(raw_conf)
 
             odds_list = comp.get("odds") or []
             odds_obj = odds_list[0] if odds_list else {}
@@ -243,70 +448,72 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago") -> dict:
                 },
             })
 
-            # Extract top leader / starter entry if present on competitor
-            for side_key, team_c, team_abbr, opp_abbr, venue_lbl in [
-                ("home", home_c, home_abbr, away_abbr, "Home"),
-                ("away", away_c, away_abbr, home_abbr, "Away"),
+            for team_c, team_abbr, opp_abbr, venue_lbl in [
+                (home_c, home_abbr, away_abbr, "Home"),
+                (away_c, away_abbr, home_abbr, "Away"),
             ]:
-                leaders = team_c.get("leaders") or []
-                pts_leader_block = next((l for l in leaders if l.get("name") == "points"), None)
-                top_list = (pts_leader_block or {}).get("leaders") or []
-                if not top_list:
+                team_id = str((team_c.get("team") or {}).get("id") or "")
+                roster = fetch_team_roster(team_id, roster_cache)
+                if not roster:
                     continue
-                ath = (top_list[0].get("athlete") or {})
-                p_name = ath.get("displayName") or ath.get("shortName")
-                if not p_name:
-                    continue
-                p_id = re.sub(r"[^a-z0-9]+", "_", f"{p_name}_{team_abbr}_{iso_date}".lower()).strip("_")
-                if p_id in seen_players:
-                    continue
-                seen_players.add(p_id)
 
-                val_num = float(top_list[0].get("value") or 15.0)
-                line_val = round(max(8.5, val_num - 0.5), 1)
-                players_out.append({
-                    "id": p_id,
-                    "name": p_name,
-                    "headshot_url": ((ath.get("headshot") or {}).get("href")) or "",
-                    "team": team_abbr,
-                    "opp": opp_abbr,
-                    "sport": "NCAAB",
-                    "conference": conference,
-                    "game_id": game_id,
-                    "date": iso_date,
-                    "date_label": date_label,
-                    "pos": ((ath.get("position") or {}).get("abbreviation")) or "G",
-                    "venue": venue_lbl,
-                    "step0_trigger": "0A Starter + Auto-Synced Slate",
-                    "mpg": 31.5,
-                    "pf": 2.0,
-                    "usg": 25.0,
-                    "opp_drtg": 103.5,
-                    "opp_drtg_rank": 15,
-                    "proj_pace": 69.8,
-                    "rest_diff": "+0d (1d vs 1d)",
-                    "injury_note": f"{conference} • {venue_name}",
-                    "opp_pos_ranks": {"PTS": 15, "REB": 15, "AST": 15, "3PM": 15, "PR": 15, "PA": 15, "PRA": 15, "RA": 15},
-                    "shot_zones": "Auto-Synced NCAAB Profile",
-                    "opp_fta_allowed": 18.0,
-                    "opp_tov_pg": 13.0,
-                    "opportunity": {"reb_chances": 5.5, "pot_ast": 4.2},
-                    "ref_crew": "NCAAB 5-Foul Standard",
-                    "without_star_label": f"{venue_lbl} Split",
-                    "markets": build_default_markets(line_val),
-                    "halftime_1h": {
-                        "MIN": 15,
-                        "PF": 1,
-                        "PTS": 7,
-                        "REB": 2,
-                        "AST": 2,
-                        "3PM": 1,
-                        "live_lines": {"PTS": line_val},
-                    },
-                })
+                # Prioritize starters if flagged, otherwise take first N active athletes
+                starters = [a for a in roster if a.get("starter")]
+                candidates = (starters + [a for a in roster if not a.get("starter")])[:players_per_team]
+
+                for idx, ath in enumerate(candidates):
+                    p_name = ath.get("displayName") or ath.get("fullName") or ath.get("shortName")
+                    if not p_name:
+                        continue
+                    p_id = re.sub(r"[^a-z0-9]+", "_", f"{p_name}_{team_abbr}_{iso_date}".lower()).strip("_")
+                    if p_id in seen_players:
+                        continue
+                    seen_players.add(p_id)
+
+                    base_pts = 15.5 if idx == 0 else 12.5
+                    players_out.append({
+                        "id": p_id,
+                        "name": p_name,
+                        "headshot_url": ((ath.get("headshot") or {}).get("href")) or "",
+                        "team": team_abbr,
+                        "opp": opp_abbr,
+                        "sport": "NCAAB",
+                        "conference": conference,
+                        "game_id": game_id,
+                        "date": iso_date,
+                        "date_label": date_label,
+                        "pos": ((ath.get("position") or {}).get("abbreviation")) or "G",
+                        "venue": venue_lbl,
+                        "step0_trigger": "0A Starter + Auto-Synced Slate",
+                        "mpg": 31.5 if idx == 0 else 27.0,
+                        "pf": 2.0,
+                        "usg": 26.0 if idx == 0 else 21.5,
+                        "opp_drtg": 103.5,
+                        "opp_drtg_rank": 15,
+                        "proj_pace": 69.8,
+                        "rest_diff": "+0d (1d vs 1d)",
+                        "injury_note": f"{conference} • {venue_name}",
+                        "opp_pos_ranks": {"PTS": 15, "REB": 15, "AST": 15, "3PM": 15, "PR": 15, "PA": 15, "PRA": 15, "RA": 15},
+                        "shot_zones": "Auto-Synced NCAAB Profile",
+                        "opp_fta_allowed": 18.0,
+                        "opp_tov_pg": 13.0,
+                        "opportunity": {"reb_chances": 5.5, "pot_ast": 4.2},
+                        "ref_crew": "NCAAB 5-Foul Standard",
+                        "without_star_label": f"{venue_lbl} Split",
+                        "markets": build_markets_for_player(p_name, base_pts, odds_lookup),
+                        "halftime_1h": {
+                            "MIN": 15,
+                            "PF": 1,
+                            "PTS": 7,
+                            "REB": 2,
+                            "AST": 2,
+                            "3PM": 1,
+                            "live_lines": {"PTS": base_pts},
+                        },
+                    })
 
     end_dt = today_cst + timedelta(days=max(0, days - 1))
-    slate_title = f"{today_cst.strftime('%b %-d').replace(' 0', ' ')} – {end_dt.strftime('%b %-d, %Y').replace(' 0', ' ')} (Auto NCAAB Slate)"
+    slate_title = f"{today_cst.strftime('%b %d').replace(' 0', ' ')} – {end_dt.strftime('%b %d, %Y').replace(' 0', ' ')} (Auto NCAAB Slate)"
     return {
         "slate_date": slate_title,
         "generated_at": datetime.now(tz).isoformat(),
@@ -323,9 +530,10 @@ def main():
     parser = argparse.ArgumentParser(description="Generate rolling NCAAB today_slate.json")
     parser.add_argument("--days", type=int, default=7, help="Number of days starting today (default: 7)")
     parser.add_argument("--out", type=str, default="today_slate.json", help="Output JSON file path")
+    parser.add_argument("--players-per-team", type=int, default=2, help="Players seeded per team (default: 2)")
     args = parser.parse_args()
 
-    slate = generate_slate(days=args.days)
+    slate = generate_slate(days=args.days, players_per_team=args.players_per_team)
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(slate, f, indent=2)
     print(f"[INFO] Wrote {len(slate['games'])} NCAAB games and {len(slate['players'])} players to {args.out}")
