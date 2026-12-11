@@ -27,6 +27,8 @@ jobs:
         run: pip install requests
 
       - name: Generate 7-Day NCAAB Slate (Dec 11 – Dec 17)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python generate_ncaab_slate.py --days 7 --out today_slate.json
 
       - name: Commit & Push Updated today_slate.json
