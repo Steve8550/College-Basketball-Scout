@@ -1,0 +1,280 @@
+{
+  "slate_date": "Thu, Dec 10, 2026 (v4.0 Multi-Sport & NCAAB Slate)",
+  "generated_at": "2026-12-10T22:13:00-06:00",
+  "rules_version": "4.0",
+  "sport": "NCAAB",
+  "conference": "Big Ten",
+  "foul_limit": 5,
+  "live_games_active": false,
+  "games": [
+    {
+      "game_id": "WASH_ILL_2026-12-10",
+      "date": "2026-12-10",
+      "date_label": "Thu, Dec 10",
+      "status": "Scheduled",
+      "matchup": "WASH @ ILL",
+      "sport": "NCAAB",
+      "conference": "Big Ten",
+      "away": {
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "record": "6-3",
+        "pace": 69.5,
+        "pace_rank": 15,
+        "ortg": 114.9,
+        "drtg": 102.8,
+        "rest_days": 2,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "ILL",
+        "name": "Illinois Fighting Illini",
+        "record": "7-1",
+        "pace": 71.2,
+        "pace_rank": 6,
+        "ortg": 118.4,
+        "drtg": 98.5,
+        "rest_days": 2,
+        "b2b": false
+      },
+      "tipoff_cst": "7:00 PM CST",
+      "venue": "State Farm Center",
+      "spread": "ILL -8.5",
+      "total": 152.5,
+      "ref_crew": {
+        "names": "Assigned Pre-Game Crew",
+        "fouls_per_game": 34.0,
+        "status": "neutral"
+      },
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "period": 0,
+        "clock": "",
+        "away_1h": 34,
+        "home_1h": 41
+      }
+    },
+    {
+      "game_id": "CHI_ORL_2026-12-10",
+      "date": "2026-12-10",
+      "date_label": "Thu, Dec 10",
+      "status": "Scheduled",
+      "matchup": "CHI @ ORL",
+      "sport": "NBA",
+      "conference": "NBA",
+      "away": {
+        "abbr": "CHI",
+        "name": "Chicago Bulls",
+        "record": "",
+        "pace": 98.1,
+        "pace_rank": 15,
+        "ortg": 114.3,
+        "drtg": 114.3,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "home": {
+        "abbr": "ORL",
+        "name": "Orlando Magic",
+        "record": "",
+        "pace": 98.1,
+        "pace_rank": 15,
+        "ortg": 114.3,
+        "drtg": 114.3,
+        "rest_days": 1,
+        "b2b": false
+      },
+      "tipoff_cst": "6:00 PM CST",
+      "venue": "Orlando Arena",
+      "spread": "TBD",
+      "total": 225.0,
+      "ref_crew": {
+        "names": "Assigned Morning of Game",
+        "fouls_per_game": 39.8,
+        "status": "neutral"
+      },
+      "halftime": {
+        "is_live": false,
+        "is_halftime": false,
+        "period": 0,
+        "clock": "",
+        "away_1h": 50,
+        "home_1h": 50
+      }
+    }
+  ],
+  "players": [
+    {
+      "id": "stojakovic_ill_2026-12-10",
+      "name": "Andrej Stojakovic",
+      "team": "ILL",
+      "opp": "WASH",
+      "sport": "NCAAB",
+      "conference": "Big Ten",
+      "game_id": "WASH_ILL_2026-12-10",
+      "date": "2026-12-10",
+      "date_label": "Thu, Dec 10",
+      "pos": "G/F",
+      "venue": "Home",
+      "step0_trigger": "0A Starter + 0B Primary Perimeter Scorer",
+      "mpg": 33.2,
+      "pf": 2.0,
+      "usg": 28.4,
+      "opp_drtg": 102.8,
+      "opp_drtg_rank": 12,
+      "proj_pace": 70.4,
+      "rest_diff": "+0d (2d vs 2d)",
+      "injury_note": "Illinois 7-1 (No. 4 AP / NET #5) \u2022 Home 6-0 at State Farm Center",
+      "opp_pos_ranks": {
+        "PTS": 14,
+        "REB": 15,
+        "AST": 13,
+        "3PM": 12,
+        "PR": 14,
+        "PA": 13,
+        "PRA": 14,
+        "RA": 14
+      },
+      "shot_zones": "Perimeter & Transition \u2022 Drives/3PT Creation",
+      "opp_fta_allowed": 18.5,
+      "opp_tov_pg": 13.2,
+      "opportunity": {
+        "reb_chances": 8.4,
+        "pot_ast": 5.8
+      },
+      "ref_crew": "NCAAB 5-Foul Standard",
+      "without_star_label": "Home Split (6-0)",
+      "markets": {
+        "PTS": {
+          "line": 21.5,
+          "odds": "-115",
+          "side": "OVER",
+          "best_book": "DK",
+          "line_source": "BOOK",
+          "best_over_line": 21.5,
+          "best_over_odds": "-115",
+          "best_over_book": "DK",
+          "best_under_line": 21.5,
+          "best_under_odds": "-105",
+          "best_under_book": "HRB",
+          "books": {
+            "DK": {
+              "over_line": 21.5,
+              "over_odds": -115,
+              "under_line": 21.5,
+              "under_odds": -105
+            },
+            "HRB": {
+              "over_line": 22.0,
+              "over_odds": -110,
+              "under_line": 21.5,
+              "under_odds": -105
+            }
+          },
+          "l5": 24.0,
+          "l10": 23.5,
+          "l20": 23.5,
+          "h2h": 22.0,
+          "szn": 23.5,
+          "venue_avg": 24.2,
+          "wo_star": 24.2,
+          "l10_logs": [
+            22,
+            25,
+            19,
+            24,
+            26,
+            23,
+            21,
+            27,
+            22,
+            22
+          ],
+          "l10_labels": [
+            "G1",
+            "G2",
+            "G3",
+            "G4",
+            "G5",
+            "G6",
+            "G7",
+            "G8",
+            "G9",
+            "G10"
+          ]
+        },
+        "REB": {
+          "line": 5.5,
+          "odds": "-110",
+          "side": "OVER",
+          "best_book": "DK",
+          "line_source": "BOOK",
+          "best_over_line": 5.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 5.5,
+          "best_under_odds": "-110",
+          "best_under_book": "HRB",
+          "books": {
+            "DK": {
+              "over_line": 5.5,
+              "over_odds": -110,
+              "under_line": 5.5,
+              "under_odds": -110
+            },
+            "HRB": {
+              "over_line": 5.5,
+              "over_odds": -112,
+              "under_line": 5.5,
+              "under_odds": -108
+            }
+          },
+          "l5": 5.6,
+          "l10": 5.4,
+          "l20": 5.4,
+          "h2h": 5.0,
+          "szn": 5.4,
+          "venue_avg": 5.7,
+          "wo_star": 5.7,
+          "l10_logs": [
+            5,
+            6,
+            4,
+            6,
+            5,
+            7,
+            5,
+            4,
+            6,
+            5
+          ],
+          "l10_labels": [
+            "G1",
+            "G2",
+            "G3",
+            "G4",
+            "G5",
+            "G6",
+            "G7",
+            "G8",
+            "G9",
+            "G10"
+          ]
+        }
+      },
+      "halftime_1h": {
+        "MIN": 16,
+        "PF": 1,
+        "PTS": 12,
+        "REB": 3,
+        "AST": 2,
+        "3PM": 2,
+        "live_lines": {
+          "PTS": 22.5,
+          "REB": 5.5
+        }
+      }
+    }
+  ]
+}
