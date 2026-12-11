@@ -206,11 +206,27 @@ def fetch_team_roster(team_id: str, cache: dict) -> list:
         return []
 
 
-def fetch_odds_api_ncaab_props(api_key: str) -> dict:
-    """Returns dict keyed by normalized (player_name, market_code) -> book lines."""
+def _parse_event_date_cst(ev: dict, tz_name: str = "America/Chicago") -> str:
+    commence = ev.get("commence_time") or ""
+    if not commence:
+        return ""
+    try:
+        dt = datetime.fromisoformat(commence.replace("Z", "+00:00"))
+        return dt.astimezone(ZoneInfo(tz_name)).strftime("%Y-%m-%d")
+    except Exception:
+        return ""
+
+
+def fetch_odds_api_ncaab_props(api_key: str, tz_name: str = "America/Chicago", max_events: int = 25) -> dict:
+    """
+    Returns dict keyed by normalized (player_name, market_code) -> book lines.
+    Prioritizes today's events first and collects DraftKings, Hard Rock Bet, and FanDuel.
+    """
     if not api_key:
         return {}
     prop_lookup = {}
+    today_str = datetime.now(ZoneInfo(tz_name)).strftime("%Y-%m-%d")
+
     try:
         ev_resp = requests.get(
             ODDS_API_EVENTS_URL,
@@ -224,8 +240,19 @@ def fetch_odds_api_ncaab_props(api_key: str) -> dict:
         print(f"[WARN] Odds API NCAAB events fetch skipped: {exc}")
         return {}
 
+    # Put today's games first, then remaining upcoming games
+    today_events = [e for e in events if _parse_event_date_cst(e, tz_name) == today_str]
+    other_events = [e for e in events if _parse_event_date_cst(e, tz_name) != today_str]
+    ordered_events = (today_events + other_events)[:max_events]
+
+    book_key_map = {
+        "draftkings": "DK",
+        "hardrockbet": "HRB",
+        "fanduel": "FD",
+    }
     markets_param = ",".join(PROP_MARKET_MAP.keys())
-    for ev in events[:25]:
+
+    for ev in ordered_events:
         ev_id = ev.get("id")
         if not ev_id:
             continue
@@ -249,11 +276,12 @@ def fetch_odds_api_ncaab_props(api_key: str) -> dict:
             ]
             if books_present:
                 print(f"[INFO] Event {ev_id} returned books: {books_present}")
+
             for bm in o_data.get("bookmakers") or []:
                 b_key = (bm.get("key") or "").lower()
-                if b_key not in ("draftkings", "hardrockbet"):
+                short_b = book_key_map.get(b_key)
+                if not short_b:
                     continue
-                short_b = "DK" if b_key == "draftkings" else "HRB"
                 for mkt in bm.get("markets") or []:
                     m_code = PROP_MARKET_MAP.get(mkt.get("key"))
                     if not m_code:
@@ -266,7 +294,7 @@ def fetch_odds_api_ncaab_props(api_key: str) -> dict:
                         if not p_name or pt is None or side not in ("OVER", "UNDER"):
                             continue
                         k = (p_name.lower(), m_code)
-                        entry = prop_lookup.setdefault(k, {"DK": {}, "HRB": {}})
+                        entry = prop_lookup.setdefault(k, {"DK": {}, "HRB": {}, "FD": {}})
                         if side == "OVER":
                             entry[short_b]["over_line"] = pt
                             entry[short_b]["over_odds"] = price
@@ -275,12 +303,14 @@ def fetch_odds_api_ncaab_props(api_key: str) -> dict:
                             entry[short_b]["under_odds"] = price
         except Exception:
             continue
+
     return prop_lookup
+
 
 def build_markets_for_player(p_name: str, base_line: float, odds_lookup: dict) -> dict:
     markets = {}
     for m_code in ("PTS", "REB", "AST"):
-        matched = odds_lookup.get((p_name.lower(), m_code))
+        matched = odds_lookup.get((p_name.lower(), m_code)) or {}
         if m_code == "PTS":
             default_line = round(max(8.5, base_line), 1)
             logs = [14, 16, 12, 18, 15, 13, 17, 15, 14, 16]
@@ -291,40 +321,95 @@ def build_markets_for_player(p_name: str, base_line: float, odds_lookup: dict) -
             default_line = 3.5
             logs = [4, 3, 5, 2, 4, 3, 4, 3, 5, 3]
 
-        dk = (matched or {}).get("DK") or {}
-        hrb = (matched or {}).get("HRB") or {}
+        dk = matched.get("DK") or {}
+        hrb = matched.get("HRB") or {}
+        fd = matched.get("FD") or {}
 
-        line = dk.get("over_line") or hrb.get("over_line") or default_line
-        odds = dk.get("over_odds") or hrb.get("over_odds") or -110
-        best_book = "DK" if dk.get("over_line") is not None else ("HRB" if hrb.get("over_line") is not None else "DK")
+        # Primary order: DK -> HRB -> FD fallback -> default seed
+        primary_candidates = [
+            ("DK", dk),
+            ("HRB", hrb),
+            ("FD", fd),
+        ]
+
+        chosen_book = None
+        chosen_over_line = None
+        chosen_over_odds = None
+        for b_code, b_dict in primary_candidates:
+            if b_dict.get("over_line") is not None:
+                chosen_book = b_code
+                chosen_over_line = b_dict.get("over_line")
+                chosen_over_odds = b_dict.get("over_odds", -110)
+                break
+
+        # If DK and HRB both have lines, compare over_line (lower is softer for OVER)
+        if dk.get("over_line") is not None and hrb.get("over_line") is not None:
+            if float(hrb["over_line"]) < float(dk["over_line"]):
+                chosen_book = "HRB"
+                chosen_over_line = hrb["over_line"]
+                chosen_over_odds = hrb.get("over_odds", -110)
+            else:
+                chosen_book = "DK"
+                chosen_over_line = dk["over_line"]
+                chosen_over_odds = dk.get("over_odds", -110)
+
+        under_book = None
+        chosen_under_line = None
+        chosen_under_odds = None
+        for b_code, b_dict in primary_candidates:
+            if b_dict.get("under_line") is not None:
+                under_book = b_code
+                chosen_under_line = b_dict.get("under_line")
+                chosen_under_odds = b_dict.get("under_odds", -110)
+                break
+
+        if dk.get("under_line") is not None and hrb.get("under_line") is not None:
+            if float(hrb["under_line"]) > float(dk["under_line"]):
+                under_book = "HRB"
+                chosen_under_line = hrb["under_line"]
+                chosen_under_odds = hrb.get("under_odds", -110)
+            else:
+                under_book = "DK"
+                chosen_under_line = dk["under_line"]
+                chosen_under_odds = dk.get("under_odds", -110)
+
+        has_live_book = chosen_book is not None
+        line = chosen_over_line if chosen_over_line is not None else default_line
+        odds = chosen_over_odds if chosen_over_odds is not None else -110
+        best_over_book = chosen_book or "DK"
+        best_under_book = under_book or best_over_book
+
+        books_payload = {}
+        for b_code, b_dict in [("DK", dk), ("HRB", hrb), ("FD", fd)]:
+            if b_dict.get("over_line") is not None or b_dict.get("under_line") is not None:
+                books_payload[b_code] = {
+                    "over_line": b_dict.get("over_line", line),
+                    "over_odds": b_dict.get("over_odds", -110),
+                    "under_line": b_dict.get("under_line", line),
+                    "under_odds": b_dict.get("under_odds", -110),
+                }
+        if not books_payload:
+            books_payload[best_over_book] = {
+                "over_line": line,
+                "over_odds": odds,
+                "under_line": chosen_under_line if chosen_under_line is not None else line,
+                "under_odds": chosen_under_odds if chosen_under_odds is not None else -110,
+            }
 
         avg_val = round(sum(logs) / len(logs), 1)
         markets[m_code] = {
             "line": line,
             "odds": str(odds),
             "side": "OVER",
-            "best_book": best_book,
-            "line_source": "ODDS_API" if matched else "ROSTER_SEED",
+            "best_book": best_over_book,
+            "line_source": "ODDS_API" if has_live_book else "ROSTER_SEED",
             "best_over_line": line,
             "best_over_odds": str(odds),
-            "best_over_book": best_book,
-            "best_under_line": dk.get("under_line") or hrb.get("under_line") or line,
-            "best_under_odds": str(dk.get("under_odds") or hrb.get("under_odds") or -110),
-            "best_under_book": "HRB" if hrb.get("under_line") is not None else "DK",
-            "books": {
-                "DK": {
-                    "over_line": dk.get("over_line", line),
-                    "over_odds": dk.get("over_odds", -110),
-                    "under_line": dk.get("under_line", line),
-                    "under_odds": dk.get("under_odds", -110),
-                },
-                "HRB": {
-                    "over_line": hrb.get("over_line", line),
-                    "over_odds": hrb.get("over_odds", -110),
-                    "under_line": hrb.get("under_line", line),
-                    "under_odds": hrb.get("under_odds", -110),
-                },
-            },
+            "best_over_book": best_over_book,
+            "best_under_line": chosen_under_line if chosen_under_line is not None else line,
+            "best_under_odds": str(chosen_under_odds if chosen_under_odds is not None else -110),
+            "best_under_book": best_under_book,
+            "books": books_payload,
             "l5": round(sum(logs[-5:]) / 5.0, 1),
             "l10": avg_val,
             "l20": avg_val,
