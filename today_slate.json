@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 11 \u2013 Dec 17, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-11T16:22:42.408040-06:00",
+  "generated_at": "2026-12-11T16:32:38.729421-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -197,8 +197,8 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Breslin Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "MSU -27.5",
+      "total": 133.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -277,8 +277,8 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Landers Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "MISS -30.5",
+      "total": 150.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
