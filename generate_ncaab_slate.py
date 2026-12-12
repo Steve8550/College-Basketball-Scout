@@ -16,9 +16,9 @@ ESPN_SCOREBOARD_URL = (
     "https://site.api.espn.com/apis/site/v2/sports/basketball/"
     "mens-college-basketball/scoreboard"
 )
-ESPN_ROSTER_URL = (
+ESPN_TEAM_URL = (
     "https://site.api.espn.com/apis/site/v2/sports/basketball/"
-    "mens-college-basketball/teams/{team_id}/roster"
+    "mens-college-basketball/teams/{team_id}"
 )
 ODDS_API_EVENTS_URL = (
     "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events"
@@ -148,7 +148,29 @@ def normalize_conference(raw_val) -> str:
     if s.isdigit():
         return "NCAA D1"
     return s
-
+    
+def fetch_team_conference(team_id: str, cache: dict) -> str:
+    if not team_id:
+        return ""
+    if team_id in cache:
+        return cache[team_id]
+    try:
+        resp = requests.get(
+            ESPN_TEAM_URL.format(team_id=team_id),
+            headers=HTTP_HEADERS,
+            timeout=15,
+        )
+        resp.raise_for_status()
+        data = resp.json() or {}
+        team_obj = data.get("team") or data
+        groups = team_obj.get("groups") or {}
+        raw_conf = groups.get("name") or groups.get("shortName") or groups.get("id") or ""
+        normalized = normalize_conference(raw_conf)
+        cache[team_id] = normalized
+        return normalized
+    except Exception:
+        cache[team_id] = ""
+        return ""
 
 def slug_abbr(text: str, fallback: str) -> str:
     cleaned = re.sub(r"[^A-Za-z0-9]+", "", (text or "").upper())
@@ -434,8 +456,9 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
     tz = ZoneInfo(tz_name)
     today_cst = datetime.now(tz).date()
     odds_key = os.getenv("ODDS_API_KEY", "").strip()
-    odds_lookup = fetch_odds_api_ncaab_props(odds_key)
+    odds_lookup = fetch_odds_api_ncaab_props(odds_key, tz_name=tz_name)
     roster_cache = {}
+    conf_cache = {}
 
     games_out = []
     players_out = []
@@ -459,6 +482,13 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
             if not competitions:
                 continue
             comp = competitions[0]
+
+            # Skip completed ("Final") games so finished matchups drop off the board
+            status_type = ((comp.get("status") or {}).get("type") or {})
+            status_desc = status_type.get("description") or "Scheduled"
+            if status_type.get("state") == "post" or status_type.get("completed") or status_desc.lower() == "final":
+                continue
+
             competitors = comp.get("competitors") or []
             home_c = next((c for c in competitors if c.get("homeAway") == "home"), None)
             away_c = next((c for c in competitors if c.get("homeAway") == "away"), None)
@@ -475,13 +505,19 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
                 continue
             seen_games.add(game_id)
 
+            home_team_id = str(home_team.get("id") or "")
+            away_team_id = str(away_team.get("id") or "")
             raw_conf = (
                 (comp.get("groups") or {}).get("name")
                 or (comp.get("groups") or {}).get("id")
                 or home_team.get("conferenceId")
                 or ""
             )
-            conference = normalize_conference(raw_conf)
+            conference = (
+                fetch_team_conference(home_team_id, conf_cache)
+                or fetch_team_conference(away_team_id, conf_cache)
+                or normalize_conference(raw_conf)
+            )
 
             odds_list = comp.get("odds") or []
             odds_obj = odds_list[0] if odds_list else {}
@@ -491,7 +527,6 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
                 total_val = 144.5
 
             venue_name = ((comp.get("venue") or {}).get("fullName")) or "Campus Arena"
-            status_desc = ((comp.get("status") or {}).get("type") or {}).get("description") or "Scheduled"
 
             away_rec = ((away_c.get("records") or [{}])[0]).get("summary") or ""
             home_rec = ((home_c.get("records") or [{}])[0]).get("summary") or ""
