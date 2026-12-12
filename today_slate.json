@@ -1,416 +1,16 @@
 {
   "slate_date": "Dec 12 \u2013 Dec 18, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-12T11:32:13.678909-06:00",
+  "generated_at": "2026-12-12T17:56:06.226012-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
   "live_games_active": false,
   "games": [
     {
-      "game_id": "GT_FLA_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "In Progress",
-      "matchup": "GT @ FLA",
-      "sport": "NCAAB",
-      "conference": "Metro (MAAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "GT",
-        "name": "Georgia Tech Yellow Jackets",
-        "record": "7-4",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "FLA",
-        "name": "Florida Gators",
-        "record": "8-2",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "11:00 AM CST",
-      "venue": "Kia Center",
-      "spread": "TBD",
-      "total": 144.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "UCF_IU_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "In Progress",
-      "matchup": "UCF @ IU",
-      "sport": "NCAAB",
-      "conference": "Mid-American (MAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "UCF",
-        "name": "UCF Knights",
-        "record": "7-3",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
-        "record": "11-0",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "11:00 AM CST",
-      "venue": "Simon Skjodt Assembly Hall",
-      "spread": "TBD",
-      "total": 144.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "PSU_ILL_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "PSU @ ILL",
-      "sport": "NCAAB",
-      "conference": "Mid-American (MAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "PSU",
-        "name": "Penn State Nittany Lions",
-        "record": "7-3",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "ILL",
-        "name": "Illinois Fighting Illini",
-        "record": "9-1",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "1:00 PM CST",
-      "venue": "State Farm Center",
-      "spread": "ILL -28.5",
-      "total": 178.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "MRMK_MSU_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "MRMK @ MSU",
-      "sport": "NCAAB",
-      "conference": "Mid-American (MAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "MRMK",
-        "name": "Merrimack Warriors",
-        "record": "4-7",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "MSU",
-        "name": "Michigan State Spartans",
-        "record": "9-1",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "1:00 PM CST",
-      "venue": "Breslin Center",
-      "spread": "MSU -28.5",
-      "total": 133.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "WGA_VAN_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "WGA @ VAN",
-      "sport": "NCAAB",
-      "conference": "Metro (MAAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "WGA",
-        "name": "West Georgia Wolves",
-        "record": "4-6",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "VAN",
-        "name": "Vanderbilt Commodores",
-        "record": "10-0",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "1:00 PM CST",
-      "venue": "Memorial Gymnasium (TN)",
-      "spread": "VAN -41.5",
-      "total": 158.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "ULM_MISS_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "ULM @ MISS",
-      "sport": "NCAAB",
-      "conference": "Metro (MAAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "ULM",
-        "name": "UL Monroe Warhawks",
-        "record": "2-10",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
-        "record": "8-1",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "1:00 PM CST",
-      "venue": "Landers Center",
-      "spread": "MISS -30.5",
-      "total": 149.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "TNTC_ARIZ_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "TNTC @ ARIZ",
-      "sport": "NCAAB",
-      "conference": "Mountain West",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "TNTC",
-        "name": "Tennessee Tech Golden Eagles",
-        "record": "10-2",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "ARIZ",
-        "name": "Arizona Wildcats",
-        "record": "8-2",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "1:30 PM CST",
-      "venue": "McKale Center at ALKEME Arena",
-      "spread": "ARIZ -23.5",
-      "total": 175.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "SJU_ALA_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "SJU @ ALA",
-      "sport": "NCAAB",
-      "conference": "Metro (MAAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "SJU",
-        "name": "St. John's Red Storm",
-        "record": "10-1",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "ALA",
-        "name": "Alabama Crimson Tide",
-        "record": "6-4",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "2:30 PM CST",
-      "venue": "Legacy Arena at BJCC",
-      "spread": "SJU -3.5",
-      "total": 175.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "LOU_UK_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "LOU @ UK",
-      "sport": "NCAAB",
-      "conference": "Metro (MAAC)",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "record": "7-3",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "UK",
-        "name": "Kentucky Wildcats",
-        "record": "7-3",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "3:00 PM CST",
-      "venue": "Rupp Arena",
-      "spread": "LOU -2.5",
-      "total": 152.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
-      "game_id": "CSUF_BYU_2026-12-12",
-      "date": "2026-12-12",
-      "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
-      "matchup": "CSUF @ BYU",
-      "sport": "NCAAB",
-      "conference": "Mountain West",
-      "foul_limit": 5,
-      "away": {
-        "abbr": "CSUF",
-        "name": "Cal State Fullerton Titans",
-        "record": "6-3",
-        "pace": 69.5,
-        "ortg": 112.0,
-        "drtg": 104.0,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "home": {
-        "abbr": "BYU",
-        "name": "BYU Cougars",
-        "record": "8-2",
-        "pace": 69.8,
-        "ortg": 113.0,
-        "drtg": 103.5,
-        "rest_days": 1,
-        "b2b": false
-      },
-      "tipoff_cst": "3:30 PM CST",
-      "venue": "Marriott Center",
-      "spread": "BYU -22.5",
-      "total": 172.5,
-      "halftime": {
-        "is_live": false,
-        "is_halftime": false,
-        "away_1h": 34,
-        "home_1h": 35
-      }
-    },
-    {
       "game_id": "MIA_TEX_2026-12-12",
       "date": "2026-12-12",
       "date_label": "Sat, Dec 12",
-      "status": "Scheduled",
+      "status": "In Progress",
       "matchup": "MIA @ TEX",
       "sport": "NCAAB",
       "conference": "Metro (MAAC)",
@@ -435,10 +35,10 @@
         "rest_days": 1,
         "b2b": false
       },
-      "tipoff_cst": "4:30 PM CST",
+      "tipoff_cst": "4:50 PM CST",
       "venue": "Toyota Center (Houston)",
-      "spread": "TEX -1.5",
-      "total": 153.5,
+      "spread": "TBD",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -477,8 +77,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "T-Mobile Center",
-      "spread": "NEB -5.5",
-      "total": 149.5,
+      "spread": "NEB -4.5",
+      "total": 147.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -518,7 +118,7 @@
       "tipoff_cst": "7:00 PM CST",
       "venue": "M&T Bank Center at Gampel Pavilion",
       "spread": "CONN -4.5",
-      "total": 148.5,
+      "total": 147.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -557,8 +157,8 @@
       },
       "tipoff_cst": "9:00 PM CST",
       "venue": "Dee Glen Smith Spectrum",
-      "spread": "USU -31.5",
-      "total": 171.5,
+      "spread": "USU -32.5",
+      "total": 173.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -597,8 +197,8 @@
       },
       "tipoff_cst": "11:00 AM CST",
       "venue": "John Paul Jones Arena",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "UVA -28.5",
+      "total": 149.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -637,8 +237,8 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Ariat Arena",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "TTU -4.5",
+      "total": 145.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -677,7 +277,7 @@
       },
       "tipoff_cst": "2:30 PM CST",
       "venue": "Toyota Center (Houston)",
-      "spread": "TBD",
+      "spread": "HOU -11.5",
       "total": 144.5,
       "halftime": {
         "is_live": false,
@@ -717,8 +317,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Alaska Airlines Arena",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "UCLA -7.5",
+      "total": 145.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -1378,7 +978,7 @@
       "away": {
         "abbr": "CAM",
         "name": "Campbell Fighting Camels",
-        "record": "4-6",
+        "record": "5-6",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -1418,7 +1018,7 @@
       "away": {
         "abbr": "DSU",
         "name": "Delaware State Hornets",
-        "record": "4-7",
+        "record": "5-7",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -1458,7 +1058,7 @@
       "away": {
         "abbr": "YSU",
         "name": "Youngstown State Penguins",
-        "record": "6-4",
+        "record": "6-5",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -1468,7 +1068,7 @@
       "home": {
         "abbr": "MISS",
         "name": "Ole Miss Rebels",
-        "record": "8-1",
+        "record": "9-1",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -1588,7 +1188,7 @@
       "home": {
         "abbr": "BYU",
         "name": "BYU Cougars",
-        "record": "8-2",
+        "record": "9-2",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -1738,7 +1338,7 @@
       "away": {
         "abbr": "LIU",
         "name": "Long Island University Sharks",
-        "record": "1-10",
+        "record": "2-10",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -1748,7 +1348,7 @@
       "home": {
         "abbr": "LOU",
         "name": "Louisville Cardinals",
-        "record": "7-3",
+        "record": "7-4",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -1868,7 +1468,7 @@
       "home": {
         "abbr": "VAN",
         "name": "Vanderbilt Commodores",
-        "record": "10-0",
+        "record": "11-0",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -1908,7 +1508,7 @@
       "home": {
         "abbr": "IU",
         "name": "Indiana Hoosiers",
-        "record": "11-0",
+        "record": "12-0",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -1948,7 +1548,7 @@
       "home": {
         "abbr": "FLA",
         "name": "Florida Gators",
-        "record": "8-2",
+        "record": "9-2",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -1978,7 +1578,7 @@
       "away": {
         "abbr": "GAST",
         "name": "Georgia State Panthers",
-        "record": "4-7",
+        "record": "5-7",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -2018,7 +1618,7 @@
       "away": {
         "abbr": "HPU",
         "name": "High Point Panthers",
-        "record": "11-0",
+        "record": "12-0",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
