@@ -20,6 +20,10 @@ ESPN_TEAM_URL = (
     "https://site.api.espn.com/apis/site/v2/sports/basketball/"
     "mens-college-basketball/teams/{team_id}"
 )
+ESPN_ROSTER_URL = (
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/"
+    "mens-college-basketball/teams/{team_id}/roster"
+)
 ODDS_API_EVENTS_URL = (
     "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events"
 )
@@ -148,7 +152,8 @@ def normalize_conference(raw_val) -> str:
     if s.isdigit():
         return "NCAA D1"
     return s
-    
+
+
 def fetch_team_conference(team_id: str, cache: dict) -> str:
     if not team_id:
         return ""
@@ -171,6 +176,7 @@ def fetch_team_conference(team_id: str, cache: dict) -> str:
     except Exception:
         cache[team_id] = ""
         return ""
+
 
 def slug_abbr(text: str, fallback: str) -> str:
     cleaned = re.sub(r"[^A-Za-z0-9]+", "", (text or "").upper())
@@ -200,6 +206,16 @@ def fetch_day_scoreboard(yyyymmdd: str) -> dict:
     return resp.json()
 
 
+def _flatten_athletes(athletes) -> list:
+    flat = []
+    for item in athletes or []:
+        if isinstance(item, dict) and "items" in item:
+            flat.extend(item.get("items") or [])
+        elif isinstance(item, dict):
+            flat.append(item)
+    return flat
+
+
 def fetch_team_roster(team_id: str, cache: dict) -> list:
     if not team_id:
         return []
@@ -212,15 +228,21 @@ def fetch_team_roster(team_id: str, cache: dict) -> list:
             timeout=15,
         )
         resp.raise_for_status()
-        data = resp.json()
-        athletes = data.get("athletes") or []
-        # ESPN roster sometimes groups athletes by position group
-        flat = []
-        for item in athletes:
-            if isinstance(item, dict) and "items" in item:
-                flat.extend(item.get("items") or [])
-            elif isinstance(item, dict):
-                flat.append(item)
+        data = resp.json() or {}
+        flat = _flatten_athletes(data.get("athletes"))
+
+        if not flat:
+            team_resp = requests.get(
+                ESPN_TEAM_URL.format(team_id=team_id),
+                params={"enable": "roster"},
+                headers=HTTP_HEADERS,
+                timeout=15,
+            )
+            if team_resp.ok:
+                team_data = team_resp.json() or {}
+                team_obj = team_data.get("team") or team_data
+                flat = _flatten_athletes(team_obj.get("athletes") or team_data.get("athletes"))
+
         cache[team_id] = flat
         return flat
     except Exception:
@@ -262,7 +284,6 @@ def fetch_odds_api_ncaab_props(api_key: str, tz_name: str = "America/Chicago", m
         print(f"[WARN] Odds API NCAAB events fetch skipped: {exc}")
         return {}
 
-    # Put today's games first, then remaining upcoming games
     today_events = [e for e in events if _parse_event_date_cst(e, tz_name) == today_str]
     other_events = [e for e in events if _parse_event_date_cst(e, tz_name) != today_str]
     ordered_events = (today_events + other_events)[:max_events]
@@ -347,7 +368,6 @@ def build_markets_for_player(p_name: str, base_line: float, odds_lookup: dict) -
         hrb = matched.get("HRB") or {}
         fd = matched.get("FD") or {}
 
-        # Primary order: DK -> HRB -> FD fallback -> default seed
         primary_candidates = [
             ("DK", dk),
             ("HRB", hrb),
@@ -364,7 +384,6 @@ def build_markets_for_player(p_name: str, base_line: float, odds_lookup: dict) -
                 chosen_over_odds = b_dict.get("over_odds", -110)
                 break
 
-        # If DK and HRB both have lines, compare over_line (lower is softer for OVER)
         if dk.get("over_line") is not None and hrb.get("over_line") is not None:
             if float(hrb["over_line"]) < float(dk["over_line"]):
                 chosen_book = "HRB"
@@ -483,7 +502,6 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
                 continue
             comp = competitions[0]
 
-            # Skip completed ("Final") games so finished matchups drop off the board
             status_type = ((comp.get("status") or {}).get("type") or {})
             status_desc = status_type.get("description") or "Scheduled"
             if status_type.get("state") == "post" or status_type.get("completed") or status_desc.lower() == "final":
@@ -581,7 +599,6 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
                 if not roster:
                     continue
 
-                # Prioritize starters if flagged, otherwise take first N active athletes
                 starters = [a for a in roster if a.get("starter")]
                 candidates = (starters + [a for a in roster if not a.get("starter")])[:players_per_team]
 
