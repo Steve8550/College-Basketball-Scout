@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 13 \u2013 Dec 19, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-13T00:28:36.804850-06:00",
+  "generated_at": "2026-12-13T11:32:33.900094-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -10,7 +10,7 @@
       "game_id": "WCU_UVA_2026-12-13",
       "date": "2026-12-13",
       "date_label": "Sun, Dec 13",
-      "status": "Scheduled",
+      "status": "In Progress",
       "matchup": "WCU @ UVA",
       "sport": "NCAAB",
       "conference": "Big 12",
@@ -37,8 +37,8 @@
       },
       "tipoff_cst": "11:00 AM CST",
       "venue": "John Paul Jones Arena",
-      "spread": "UVA -27.5",
-      "total": 148.5,
+      "spread": "TBD",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -77,7 +77,7 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Ariat Arena",
-      "spread": "TTU -5.5",
+      "spread": "TTU -6.5",
       "total": 144.5,
       "halftime": {
         "is_live": false,
@@ -118,7 +118,7 @@
       "tipoff_cst": "2:30 PM CST",
       "venue": "Toyota Center (Houston)",
       "spread": "HOU -11.5",
-      "total": 144.5,
+      "total": 143.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -658,7 +658,7 @@
       "away": {
         "abbr": "SCU",
         "name": "Santa Clara Broncos",
-        "record": "8-3",
+        "record": "8-4",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -3555,23 +3555,23 @@
       "without_star_label": "Away Split",
       "markets": {
         "PTS": {
-          "line": 12.5,
-          "odds": "-110",
+          "line": 19.5,
+          "odds": "-128",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 12.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 12.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 19.5,
+          "best_over_odds": "-128",
+          "best_over_book": "FD",
+          "best_under_line": 19.5,
+          "best_under_odds": "-102",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 12.5,
-              "over_odds": -110,
-              "under_line": 12.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 19.5,
+              "over_odds": -128,
+              "under_line": 19.5,
+              "under_odds": -102
             }
           },
           "l5": 15.0,
@@ -39283,23 +39283,23 @@
       "without_star_label": "Home Split",
       "markets": {
         "PTS": {
-          "line": 12.5,
-          "odds": "-110",
+          "line": 19.5,
+          "odds": "-128",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 12.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 12.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 19.5,
+          "best_over_odds": "-128",
+          "best_over_book": "FD",
+          "best_under_line": 19.5,
+          "best_under_odds": "-102",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 12.5,
-              "over_odds": -110,
-              "under_line": 12.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 19.5,
+              "over_odds": -128,
+              "under_line": 19.5,
+              "under_odds": -102
             }
           },
           "l5": 15.0,
