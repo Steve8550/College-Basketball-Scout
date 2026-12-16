@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 15 \u2013 Dec 21, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-15T11:53:30.839939-06:00",
+  "generated_at": "2026-12-15T18:06:14.618723-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -10,7 +10,7 @@
       "game_id": "CAM_DUKE_2026-12-15",
       "date": "2026-12-15",
       "date_label": "Tue, Dec 15",
-      "status": "Scheduled",
+      "status": "In Progress",
       "matchup": "CAM @ DUKE",
       "sport": "NCAAB",
       "conference": "Big 12",
@@ -37,8 +37,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Cameron Indoor Stadium",
-      "spread": "DUKE -31.5",
-      "total": 149.5,
+      "spread": "TBD",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -50,7 +50,7 @@
       "game_id": "DSU_CONN_2026-12-15",
       "date": "2026-12-15",
       "date_label": "Tue, Dec 15",
-      "status": "Scheduled",
+      "status": "In Progress",
       "matchup": "DSU @ CONN",
       "sport": "NCAAB",
       "conference": "Big Ten",
@@ -77,8 +77,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "PeoplesBank Arena",
-      "spread": "CONN -41.5",
-      "total": 138.5,
+      "spread": "TBD",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -90,7 +90,7 @@
       "game_id": "YSU_MISS_2026-12-15",
       "date": "2026-12-15",
       "date_label": "Tue, Dec 15",
-      "status": "Scheduled",
+      "status": "In Progress",
       "matchup": "YSU @ MISS",
       "sport": "NCAAB",
       "conference": "Metro (MAAC)",
@@ -117,8 +117,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "The Sandy and John Black Pavilion at Ole Miss",
-      "spread": "MISS -27.5",
-      "total": 147.5,
+      "spread": "TBD",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -158,7 +158,7 @@
       "tipoff_cst": "6:30 PM CST",
       "venue": "United Supermarkets Arena",
       "spread": "TTU -34.5",
-      "total": 136.5,
+      "total": 135.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -197,8 +197,8 @@
       },
       "tipoff_cst": "8:00 PM CST",
       "venue": "Marriott Center",
-      "spread": "BYU -33.5",
-      "total": 170.5,
+      "spread": "BYU -34.5",
+      "total": 171.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -237,8 +237,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Watsco Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "MIA -46.5",
+      "total": 162.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -277,8 +277,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Hope Coliseum",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "WVU -28.5",
+      "total": 136.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -298,7 +298,7 @@
       "away": {
         "abbr": "MORE",
         "name": "Morehead State Eagles",
-        "record": "4-7",
+        "record": "5-7",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -317,8 +317,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Food City Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "TENN -32.5",
+      "total": 143.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -357,8 +357,8 @@
       },
       "tipoff_cst": "8:00 PM CST",
       "venue": "Moody Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "TEX -15.5",
+      "total": 161.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -628,7 +628,7 @@
       "home": {
         "abbr": "LSU",
         "name": "LSU Tigers",
-        "record": "11-0",
+        "record": "10-0",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -1538,7 +1538,7 @@
       "away": {
         "abbr": "PV",
         "name": "Prairie View A&M Panthers",
-        "record": "3-8",
+        "record": "4-8",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -1884,12 +1884,12 @@
       "markets": {
         "PTS": {
           "line": 12.5,
-          "odds": "-105",
+          "odds": "-102",
           "side": "OVER",
           "best_book": "FD",
           "line_source": "ODDS_API",
           "best_over_line": 12.5,
-          "best_over_odds": "-105",
+          "best_over_odds": "-102",
           "best_over_book": "FD",
           "best_under_line": 12.5,
           "best_under_odds": "-125",
@@ -1897,7 +1897,7 @@
           "books": {
             "FD": {
               "over_line": 12.5,
-              "over_odds": -105,
+              "over_odds": -102,
               "under_line": 12.5,
               "under_odds": -125
             }
@@ -12092,12 +12092,12 @@
       "markets": {
         "PTS": {
           "line": 12.5,
-          "odds": "-105",
+          "odds": "-102",
           "side": "OVER",
           "best_book": "FD",
           "line_source": "ODDS_API",
           "best_over_line": 12.5,
-          "best_over_odds": "-105",
+          "best_over_odds": "-102",
           "best_over_book": "FD",
           "best_under_line": 12.5,
           "best_under_odds": "-125",
@@ -12105,7 +12105,7 @@
           "books": {
             "FD": {
               "over_line": 12.5,
-              "over_odds": -105,
+              "over_odds": -102,
               "under_line": 12.5,
               "under_odds": -125
             }
@@ -34364,12 +34364,12 @@
       "markets": {
         "PTS": {
           "line": 12.5,
-          "odds": "-105",
+          "odds": "-102",
           "side": "OVER",
           "best_book": "FD",
           "line_source": "ODDS_API",
           "best_over_line": 12.5,
-          "best_over_odds": "-105",
+          "best_over_odds": "-102",
           "best_over_book": "FD",
           "best_under_line": 12.5,
           "best_under_odds": "-125",
@@ -34377,7 +34377,7 @@
           "books": {
             "FD": {
               "over_line": 12.5,
-              "over_odds": -105,
+              "over_odds": -102,
               "under_line": 12.5,
               "under_odds": -125
             }
