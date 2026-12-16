@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 16 \u2013 Dec 22, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-16T11:10:33.516763-06:00",
+  "generated_at": "2026-12-16T17:26:22.358189-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -37,8 +37,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Watsco Center",
-      "spread": "MIA -46.5",
-      "total": 160.5,
+      "spread": "MIA -47.5",
+      "total": 161.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -78,7 +78,7 @@
       "tipoff_cst": "6:00 PM CST",
       "venue": "Hope Coliseum",
       "spread": "WVU -29.5",
-      "total": 134.5,
+      "total": 133.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -117,8 +117,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Food City Center",
-      "spread": "TENN -32.5",
-      "total": 142.5,
+      "spread": "TENN -31.5",
+      "total": 143.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -158,7 +158,7 @@
       "tipoff_cst": "8:00 PM CST",
       "venue": "Moody Center",
       "spread": "TEX -15.5",
-      "total": 161.5,
+      "total": 159.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -197,7 +197,7 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Pinnacle Bank Arena",
-      "spread": "TBD",
+      "spread": "NEB -34.5",
       "total": 144.5,
       "halftime": {
         "is_live": false,
@@ -237,8 +237,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Reed Arena",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "TA&M -41.5",
+      "total": 161.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -277,8 +277,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Cameron Indoor Stadium",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "DUKE -34.5",
+      "total": 148.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
