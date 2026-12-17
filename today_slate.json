@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 17 \u2013 Dec 23, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-17T11:08:45.261786-06:00",
+  "generated_at": "2026-12-17T17:27:07.698242-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -38,7 +38,7 @@
       "tipoff_cst": "6:00 PM CST",
       "venue": "Pinnacle Bank Arena",
       "spread": "NEB -34.5",
-      "total": 144.5,
+      "total": 143.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -157,8 +157,8 @@
       },
       "tipoff_cst": "4:00 PM CST",
       "venue": "Memorial Gymnasium (TN)",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "VAN -38.5",
+      "total": 149.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -197,8 +197,8 @@
       },
       "tipoff_cst": "4:30 PM CST",
       "venue": "Simon Skjodt Assembly Hall",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "IU -8.5",
+      "total": 148.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -237,8 +237,8 @@
       },
       "tipoff_cst": "5:00 PM CST",
       "venue": "VyStar Veterans Memorial Arena",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "FLA -10.5",
+      "total": 149.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -277,8 +277,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Pete Maravich Assembly Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "LSU -9.5",
+      "total": 154.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -3788,14 +3788,14 @@
           "best_over_odds": "-110",
           "best_over_book": "FD",
           "best_under_line": 13.5,
-          "best_under_odds": "-120",
+          "best_under_odds": "-118",
           "best_under_book": "FD",
           "books": {
             "FD": {
               "over_line": 13.5,
               "over_odds": -110,
               "under_line": 13.5,
-              "under_odds": -120
+              "under_odds": -118
             }
           },
           "l5": 15.0,
@@ -26060,14 +26060,14 @@
           "best_over_odds": "-110",
           "best_over_book": "FD",
           "best_under_line": 13.5,
-          "best_under_odds": "-120",
+          "best_under_odds": "-118",
           "best_under_book": "FD",
           "books": {
             "FD": {
               "over_line": 13.5,
               "over_odds": -110,
               "under_line": 13.5,
-              "under_odds": -120
+              "under_odds": -118
             }
           },
           "l5": 15.0,
