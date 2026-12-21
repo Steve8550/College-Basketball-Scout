@@ -135,6 +135,10 @@ PROP_MARKET_MAP = {
 }
 
 
+def _norm_abbr(val: str) -> str:
+    return re.sub(r"[^A-Z0-9]+", "", str(val or "").upper())
+
+
 def normalize_conference(raw_val) -> str:
     if raw_val is None:
         return "NCAA D1"
@@ -471,6 +475,67 @@ def build_markets_for_player(p_name: str, base_line: float, odds_lookup: dict) -
     return markets
 
 
+def sync_ncaab_final_statuses(slate: dict, tz_name: str = "America/Chicago") -> dict:
+    """Stamp completed NCAAB games as Final/post using ESPN's scoreboard."""
+    games = slate.get("games") or []
+    if not games:
+        return slate
+
+    dates = sorted({str(g.get("date", ""))[:10].replace("-", "") for g in games if g.get("date")})
+    espn_states = {}
+
+    for ymd in dates:
+        if len(ymd) != 8:
+            continue
+        try:
+            resp = requests.get(
+                ESPN_SCOREBOARD_URL,
+                params={"dates": ymd, "limit": 500},
+                headers=HTTP_HEADERS,
+                timeout=20,
+            )
+            resp.raise_for_status()
+            data = resp.json() or {}
+        except Exception:
+            continue
+
+        for ev in data.get("events") or []:
+            comp = ((ev.get("competitions") or [{}])[0]) or {}
+            status_type = ((comp.get("status") or {}).get("type")) or {}
+            state = str(status_type.get("state") or "").lower()
+            completed = bool(status_type.get("completed"))
+            detail = status_type.get("shortDetail") or "Final"
+
+            competitors = comp.get("competitors") or []
+            home = next((c for c in competitors if c.get("homeAway") == "home"), {})
+            away = next((c for c in competitors if c.get("homeAway") == "away"), {})
+            h_abbr = _norm_abbr((home.get("team") or {}).get("abbreviation"))
+            a_abbr = _norm_abbr((away.get("team") or {}).get("abbreviation"))
+            if h_abbr and a_abbr:
+                espn_states[(ymd, a_abbr, h_abbr)] = (state, completed, detail)
+
+    for g in games:
+        ymd = str(g.get("date", ""))[:10].replace("-", "")
+        parts = [_norm_abbr(x) for x in str(g.get("matchup", "")).split("@")]
+        match = espn_states.get((ymd, parts[0], parts[1])) if len(parts) == 2 else None
+        if not match:
+            continue
+
+        state, completed, detail = match
+        g["live_state"] = state
+        if state == "post" or completed:
+            g["status"] = "Final"
+            g["completed"] = True
+            g["status_detail"] = detail
+            ht = g.setdefault("halftime", {})
+            ht["is_live"] = False
+            ht["is_halftime"] = False
+            ht["game_state"] = "post"
+
+    slate["status_synced_at"] = datetime.now(ZoneInfo(tz_name)).isoformat()
+    return slate
+
+
 def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_team: int = 2) -> dict:
     tz = ZoneInfo(tz_name)
     today_cst = datetime.now(tz).date()
@@ -504,8 +569,11 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
 
             status_type = ((comp.get("status") or {}).get("type") or {})
             status_desc = status_type.get("description") or "Scheduled"
-            if status_type.get("state") == "post" or status_type.get("completed") or status_desc.lower() == "final":
-                continue
+            is_final = (
+                status_type.get("state") == "post"
+                or status_type.get("completed")
+                or status_desc.lower() == "final"
+            )
 
             competitors = comp.get("competitors") or []
             home_c = next((c for c in competitors if c.get("homeAway") == "home"), None)
@@ -553,7 +621,9 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
                 "game_id": game_id,
                 "date": iso_date,
                 "date_label": date_label,
-                "status": status_desc,
+                "status": "Final" if is_final else status_desc,
+                "live_state": "post" if is_final else str(status_type.get("state") or "pre").lower(),
+                "completed": bool(is_final),
                 "matchup": f"{away_abbr} @ {home_abbr}",
                 "sport": "NCAAB",
                 "conference": conference,
@@ -585,6 +655,7 @@ def generate_slate(days: int = 7, tz_name: str = "America/Chicago", players_per_
                 "halftime": {
                     "is_live": False,
                     "is_halftime": False,
+                    "game_state": "post" if is_final else "pre",
                     "away_1h": 34,
                     "home_1h": 35,
                 },
@@ -675,6 +746,7 @@ def main():
     args = parser.parse_args()
 
     slate = generate_slate(days=args.days, players_per_team=args.players_per_team)
+    slate = sync_ncaab_final_statuses(slate)
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(slate, f, indent=2)
     print(f"[INFO] Wrote {len(slate['games'])} NCAAB games and {len(slate['players'])} players to {args.out}")
