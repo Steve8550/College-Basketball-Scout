@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 21 \u2013 Dec 27, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-21T00:03:50.226599-06:00",
+  "generated_at": "2026-12-21T11:12:04.989027-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -39,7 +39,7 @@
       },
       "tipoff_cst": "12:00 PM CST",
       "venue": "Watsco Center",
-      "spread": "MIA -41.5",
+      "spread": "MIA -40.5",
       "total": 151.5,
       "halftime": {
         "is_live": false,
@@ -82,8 +82,8 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Reed Arena",
-      "spread": "TA&M -32.5",
-      "total": 180.5,
+      "spread": "TA&M -31.5",
+      "total": 181.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -125,8 +125,8 @@
       },
       "tipoff_cst": "4:00 PM CST",
       "venue": "Memorial Gymnasium (TN)",
-      "spread": "VAN -32.5",
-      "total": 156.5,
+      "spread": "VAN -31.5",
+      "total": 154.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -169,7 +169,7 @@
       "tipoff_cst": "5:30 PM CST",
       "venue": "Fifth Third Arena (TX)",
       "spread": "USU -9.5",
-      "total": 157.5,
+      "total": 155.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -212,7 +212,7 @@
       "tipoff_cst": "6:00 PM CST",
       "venue": "Madison Square Garden",
       "spread": "DUKE -3.5",
-      "total": 141.5,
+      "total": 140.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -254,7 +254,7 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Tower Hill Arena",
-      "spread": "FLA -48.5",
+      "spread": "FLA -47.5",
       "total": 147.5,
       "halftime": {
         "is_live": false,
@@ -298,7 +298,7 @@
       "tipoff_cst": "6:00 PM CST",
       "venue": "Hope Coliseum",
       "spread": "WVU -36.5",
-      "total": 136.5,
+      "total": 137.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -383,8 +383,8 @@
       },
       "tipoff_cst": "8:00 PM CST",
       "venue": "McKale Center at ALKEME Arena",
-      "spread": "ARIZ -26.5",
-      "total": 151.5,
+      "spread": "ARIZ -25.5",
+      "total": 152.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -4984,23 +4984,23 @@
       "without_star_label": "Home Split",
       "markets": {
         "PTS": {
-          "line": 12.5,
-          "odds": "-110",
+          "line": 13.5,
+          "odds": "-130",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 12.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 12.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 13.5,
+          "best_over_odds": "-130",
+          "best_over_book": "FD",
+          "best_under_line": 13.5,
+          "best_under_odds": "100",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 12.5,
-              "over_odds": -110,
-              "under_line": 12.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 13.5,
+              "over_odds": -130,
+              "under_line": 13.5,
+              "under_odds": 100
             }
           },
           "l5": 15.0,
@@ -22342,5 +22342,5 @@
       }
     }
   ],
-  "status_synced_at": "2026-12-21T00:03:50.596226-06:00"
+  "status_synced_at": "2026-12-21T11:12:05.273686-06:00"
 }
