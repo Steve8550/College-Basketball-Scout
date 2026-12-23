@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 23 \u2013 Dec 29, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-23T11:15:29.965527-06:00",
+  "generated_at": "2026-12-23T17:28:49.341637-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -10,9 +10,9 @@
       "game_id": "GTWN_CONN_2026-12-23",
       "date": "2026-12-23",
       "date_label": "Wed, Dec 23",
-      "status": "Scheduled",
-      "live_state": "pre",
-      "completed": false,
+      "status": "Final",
+      "live_state": "post",
+      "completed": true,
       "matchup": "GTWN @ CONN",
       "sport": "NCAAB",
       "conference": "Big Ten",
@@ -20,7 +20,7 @@
       "away": {
         "abbr": "GTWN",
         "name": "Georgetown Hoyas",
-        "record": "9-4",
+        "record": "9-5",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -30,7 +30,7 @@
       "home": {
         "abbr": "CONN",
         "name": "UConn Huskies",
-        "record": "8-4",
+        "record": "9-4",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -39,15 +39,16 @@
       },
       "tipoff_cst": "2:00 PM CST",
       "venue": "PeoplesBank Arena",
-      "spread": "CONN -13.5",
-      "total": 145.5,
+      "spread": "TBD",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
-        "game_state": "pre",
+        "game_state": "post",
         "away_1h": 34,
         "home_1h": 35
-      }
+      },
+      "status_detail": "Final"
     },
     {
       "game_id": "SJU_HALL_2026-12-23",
@@ -83,7 +84,7 @@
       "tipoff_cst": "7:00 PM CST",
       "venue": "Prudential Center",
       "spread": "SJU -7.5",
-      "total": 141.5,
+      "total": 140.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -23313,5 +23314,5 @@
       }
     }
   ],
-  "status_synced_at": "2026-12-23T11:15:30.202408-06:00"
+  "status_synced_at": "2026-12-23T17:28:49.991711-06:00"
 }
