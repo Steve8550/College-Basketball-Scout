@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 24 \u2013 Dec 30, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-24T11:11:30.363849-06:00",
+  "generated_at": "2026-12-24T17:31:01.705515-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -426,8 +426,8 @@
       },
       "tipoff_cst": "11:00 AM CST",
       "venue": "Littlejohn Coliseum",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "UVA -10.5",
+      "total": 140.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -813,8 +813,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Watsco Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "MIA -10.5",
+      "total": 156.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -942,8 +942,8 @@
       },
       "tipoff_cst": "9:00 PM CST",
       "venue": "Pauley Pavilion",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "UCLA -9.5",
+      "total": 148.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -25255,5 +25255,5 @@
       }
     }
   ],
-  "status_synced_at": "2026-12-24T11:11:30.752954-06:00"
+  "status_synced_at": "2026-12-24T17:31:02.425852-06:00"
 }
