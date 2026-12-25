@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 25 \u2013 Dec 31, 2026 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-25T11:06:10.280350-06:00",
+  "generated_at": "2026-12-25T17:27:55.286462-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -26226,5 +26226,5 @@
       }
     }
   ],
-  "status_synced_at": "2026-12-25T11:06:10.712775-06:00"
+  "status_synced_at": "2026-12-25T17:27:55.789321-06:00"
 }
