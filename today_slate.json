@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 26 \u2013 Jan 1, 2027 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-26T11:00:02.586119-06:00",
+  "generated_at": "2026-12-26T17:24:02.595472-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -340,8 +340,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Pete Maravich Assembly Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "LSU -19.5",
+      "total": 152.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -27197,5 +27197,5 @@
       }
     }
   ],
-  "status_synced_at": "2026-12-26T11:00:03.273320-06:00"
+  "status_synced_at": "2026-12-26T17:24:03.515077-06:00"
 }
