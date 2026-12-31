@@ -1,6 +1,6 @@
 {
   "slate_date": "Dec 31 \u2013 Jan 6, 2027 (Auto NCAAB Slate)",
-  "generated_at": "2026-12-31T11:14:08.369910-06:00",
+  "generated_at": "2026-12-31T17:27:22.378300-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -39,8 +39,8 @@
       },
       "tipoff_cst": "6:00 PM CST",
       "venue": "Hinkle Fieldhouse",
-      "spread": "CONN -8.5",
-      "total": 143.5,
+      "spread": "CONN -10.5",
+      "total": 144.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -61182,5 +61182,5 @@
       }
     }
   ],
-  "status_synced_at": "2026-12-31T11:14:08.962476-06:00"
+  "status_synced_at": "2026-12-31T17:27:22.819140-06:00"
 }
