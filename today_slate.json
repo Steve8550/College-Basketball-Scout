@@ -1,6 +1,6 @@
 {
   "slate_date": "Jan 1 \u2013 Jan 7, 2027 (Auto NCAAB Slate)",
-  "generated_at": "2027-01-01T11:09:24.043313-06:00",
+  "generated_at": "2027-01-01T17:27:16.268245-06:00",
   "rules_version": "4.0",
   "sport": "NCAAB",
   "foul_limit": 5,
@@ -10,9 +10,9 @@
       "game_id": "WUUT_USU_2027-01-01",
       "date": "2027-01-01",
       "date_label": "Fri, Jan 1",
-      "status": "Scheduled",
-      "live_state": "pre",
-      "completed": false,
+      "status": "Final",
+      "live_state": "post",
+      "completed": true,
       "matchup": "WUUT @ USU",
       "sport": "NCAAB",
       "conference": "Atlantic 10",
@@ -30,7 +30,7 @@
       "home": {
         "abbr": "USU",
         "name": "Utah State Aggies",
-        "record": "12-2",
+        "record": "13-2",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -44,10 +44,11 @@
       "halftime": {
         "is_live": false,
         "is_halftime": false,
-        "game_state": "pre",
+        "game_state": "post",
         "away_1h": 34,
         "home_1h": 35
-      }
+      },
+      "status_detail": "Final"
     },
     {
       "game_id": "ARIZ_ISU_2027-01-02",
@@ -82,7 +83,7 @@
       },
       "tipoff_cst": "11:00 AM CST",
       "venue": "Hilton Coliseum",
-      "spread": "ISU -1.5",
+      "spread": "ISU -3.5",
       "total": 150.5,
       "halftime": {
         "is_live": false,
@@ -168,8 +169,8 @@
       },
       "tipoff_cst": "12:00 PM CST",
       "venue": "The Sandy and John Black Pavilion at Ole Miss",
-      "spread": "MISS -8.5",
-      "total": 148.5,
+      "spread": "MISS -9.5",
+      "total": 150.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -212,7 +213,7 @@
       "tipoff_cst": "12:30 PM CST",
       "venue": "Allen Fieldhouse",
       "spread": "KU -8.5",
-      "total": 146.5,
+      "total": 147.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -297,8 +298,8 @@
       },
       "tipoff_cst": "1:00 PM CST",
       "venue": "Petersen Events Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "MIA -6.5",
+      "total": 151.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -340,8 +341,8 @@
       },
       "tipoff_cst": "1:15 PM CST",
       "venue": "Cameron Indoor Stadium",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "DUKE -16.5",
+      "total": 145.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -384,7 +385,7 @@
       "tipoff_cst": "2:30 PM CST",
       "venue": "Pete Maravich Assembly Center",
       "spread": "LSU -12.5",
-      "total": 149.5,
+      "total": 150.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -427,7 +428,7 @@
       "tipoff_cst": "2:45 PM CST",
       "venue": "Pinnacle Bank Arena",
       "spread": "NEB -3.5",
-      "total": 150.5,
+      "total": 149.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -470,7 +471,7 @@
       "tipoff_cst": "3:00 PM CST",
       "venue": "Lloyd Noble Center",
       "spread": "UK -1.5",
-      "total": 141.5,
+      "total": 142.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -555,8 +556,8 @@
       },
       "tipoff_cst": "5:00 PM CST",
       "venue": "John Paul Jones Arena",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "UVA -14.5",
+      "total": 147.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -598,8 +599,8 @@
       },
       "tipoff_cst": "5:00 PM CST",
       "venue": "XFINITY Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "UCLA -4.5",
+      "total": 146.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -641,8 +642,8 @@
       },
       "tipoff_cst": "7:00 PM CST",
       "venue": "Kohl Center",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "ILL -13.5",
+      "total": 166.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -728,7 +729,7 @@
       "tipoff_cst": "7:00 PM CST",
       "venue": "Food City Center",
       "spread": "VAN -2.5",
-      "total": 145.5,
+      "total": 146.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -770,8 +771,8 @@
       },
       "tipoff_cst": "7:30 PM CST",
       "venue": "Reed Arena",
-      "spread": "TBD",
-      "total": 144.5,
+      "spread": "TA&M -4.5",
+      "total": 165.5,
       "halftime": {
         "is_live": false,
         "is_halftime": false,
@@ -1353,7 +1354,7 @@
       "away": {
         "abbr": "MUR",
         "name": "Murray State Racers",
-        "record": "14-1",
+        "record": "15-1",
         "pace": 69.5,
         "ortg": 112.0,
         "drtg": 104.0,
@@ -2567,7 +2568,7 @@
       "home": {
         "abbr": "USU",
         "name": "Utah State Aggies",
-        "record": "12-2",
+        "record": "13-2",
         "pace": 69.8,
         "ortg": 113.0,
         "drtg": 103.5,
@@ -8115,23 +8116,23 @@
       "without_star_label": "Away Split",
       "markets": {
         "PTS": {
-          "line": 15.5,
-          "odds": "-110",
+          "line": 13.5,
+          "odds": "-108",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 15.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 15.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 13.5,
+          "best_over_odds": "-108",
+          "best_over_book": "FD",
+          "best_under_line": 13.5,
+          "best_under_odds": "-120",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 15.5,
-              "over_odds": -110,
-              "under_line": 15.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 13.5,
+              "over_odds": -108,
+              "under_line": 13.5,
+              "under_odds": -120
             }
           },
           "l5": 15.0,
@@ -8174,23 +8175,23 @@
           "verdict_33": "LEAN"
         },
         "REB": {
-          "line": 5.5,
-          "odds": "-110",
+          "line": 4.5,
+          "odds": "-114",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 5.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 5.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 4.5,
+          "best_over_odds": "-114",
+          "best_over_book": "FD",
+          "best_under_line": 4.5,
+          "best_under_odds": "-114",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 5.5,
-              "over_odds": -110,
-              "under_line": 5.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 4.5,
+              "over_odds": -114,
+              "under_line": 4.5,
+              "under_odds": -114
             }
           },
           "l5": 5.4,
@@ -8347,23 +8348,23 @@
       "without_star_label": "Away Split",
       "markets": {
         "PTS": {
-          "line": 12.5,
-          "odds": "-110",
+          "line": 16.5,
+          "odds": "-104",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 12.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 12.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 16.5,
+          "best_over_odds": "-104",
+          "best_over_book": "FD",
+          "best_under_line": 16.5,
+          "best_under_odds": "-125",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 12.5,
-              "over_odds": -110,
-              "under_line": 12.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 16.5,
+              "over_odds": -104,
+              "under_line": 16.5,
+              "under_odds": -125
             }
           },
           "l5": 15.0,
@@ -8407,22 +8408,22 @@
         },
         "REB": {
           "line": 5.5,
-          "odds": "-110",
+          "odds": "102",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
           "best_over_line": 5.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
+          "best_over_odds": "102",
+          "best_over_book": "FD",
           "best_under_line": 5.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_under_odds": "-136",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
+            "FD": {
               "over_line": 5.5,
-              "over_odds": -110,
+              "over_odds": 102,
               "under_line": 5.5,
-              "under_odds": -110
+              "under_odds": -136
             }
           },
           "l5": 5.4,
@@ -9739,23 +9740,23 @@
       "without_star_label": "Home Split",
       "markets": {
         "PTS": {
-          "line": 13.5,
-          "odds": "-130",
+          "line": 12.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 13.5,
-          "best_over_odds": "-130",
-          "best_over_book": "FD",
-          "best_under_line": 13.5,
-          "best_under_odds": "100",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 12.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 12.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 13.5,
-              "over_odds": -130,
-              "under_line": 13.5,
-              "under_odds": 100
+            "DK": {
+              "over_line": 12.5,
+              "over_odds": -110,
+              "under_line": 12.5,
+              "under_odds": -110
             }
           },
           "l5": 15.0,
@@ -9857,23 +9858,23 @@
           "verdict_33": "LEAN"
         },
         "AST": {
-          "line": 4.5,
-          "odds": "-125",
+          "line": 3.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 4.5,
-          "best_over_odds": "-125",
-          "best_over_book": "FD",
-          "best_under_line": 4.5,
-          "best_under_odds": "-106",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 3.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 3.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 4.5,
-              "over_odds": -125,
-              "under_line": 4.5,
-              "under_odds": -106
+            "DK": {
+              "over_line": 3.5,
+              "over_odds": -110,
+              "under_line": 3.5,
+              "under_odds": -110
             }
           },
           "l5": 3.6,
@@ -10203,23 +10204,23 @@
       "without_star_label": "Away Split",
       "markets": {
         "PTS": {
-          "line": 18.5,
-          "odds": "-108",
+          "line": 12.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 18.5,
-          "best_over_odds": "-108",
-          "best_over_book": "FD",
-          "best_under_line": 18.5,
-          "best_under_odds": "-120",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 12.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 12.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 18.5,
-              "over_odds": -108,
-              "under_line": 18.5,
-              "under_odds": -120
+            "DK": {
+              "over_line": 12.5,
+              "over_odds": -110,
+              "under_line": 12.5,
+              "under_odds": -110
             }
           },
           "l5": 15.0,
@@ -19947,23 +19948,23 @@
       "without_star_label": "Home Split",
       "markets": {
         "PTS": {
-          "line": 9.5,
-          "odds": "-108",
+          "line": 12.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 9.5,
-          "best_over_odds": "-108",
-          "best_over_book": "FD",
-          "best_under_line": 9.5,
-          "best_under_odds": "-120",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 12.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 12.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 9.5,
-              "over_odds": -108,
-              "under_line": 9.5,
-              "under_odds": -120
+            "DK": {
+              "over_line": 12.5,
+              "over_odds": -110,
+              "under_line": 12.5,
+              "under_odds": -110
             }
           },
           "l5": 15.0,
@@ -20006,23 +20007,23 @@
           "verdict_33": "LEAN"
         },
         "REB": {
-          "line": 9.5,
-          "odds": "116",
+          "line": 5.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 9.5,
-          "best_over_odds": "116",
-          "best_over_book": "FD",
-          "best_under_line": 9.5,
-          "best_under_odds": "-154",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 5.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 5.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 9.5,
-              "over_odds": 116,
-              "under_line": 9.5,
-              "under_odds": -154
+            "DK": {
+              "over_line": 5.5,
+              "over_odds": -110,
+              "under_line": 5.5,
+              "under_odds": -110
             }
           },
           "l5": 5.4,
@@ -48251,23 +48252,23 @@
       "without_star_label": "Away Split",
       "markets": {
         "PTS": {
-          "line": 18.5,
-          "odds": "-108",
+          "line": 12.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 18.5,
-          "best_over_odds": "-108",
-          "best_over_book": "FD",
-          "best_under_line": 18.5,
-          "best_under_odds": "-120",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 12.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 12.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 18.5,
-              "over_odds": -108,
-              "under_line": 18.5,
-              "under_odds": -120
+            "DK": {
+              "over_line": 12.5,
+              "over_odds": -110,
+              "under_line": 12.5,
+              "under_odds": -110
             }
           },
           "l5": 15.0,
@@ -50339,23 +50340,23 @@
       "without_star_label": "Home Split",
       "markets": {
         "PTS": {
-          "line": 15.5,
-          "odds": "-110",
+          "line": 13.5,
+          "odds": "-108",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 15.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 15.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 13.5,
+          "best_over_odds": "-108",
+          "best_over_book": "FD",
+          "best_under_line": 13.5,
+          "best_under_odds": "-120",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 15.5,
-              "over_odds": -110,
-              "under_line": 15.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 13.5,
+              "over_odds": -108,
+              "under_line": 13.5,
+              "under_odds": -120
             }
           },
           "l5": 15.0,
@@ -50398,23 +50399,23 @@
           "verdict_33": "LEAN"
         },
         "REB": {
-          "line": 5.5,
-          "odds": "-110",
+          "line": 4.5,
+          "odds": "-114",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 5.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 5.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 4.5,
+          "best_over_odds": "-114",
+          "best_over_book": "FD",
+          "best_under_line": 4.5,
+          "best_under_odds": "-114",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 5.5,
-              "over_odds": -110,
-              "under_line": 5.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 4.5,
+              "over_odds": -114,
+              "under_line": 4.5,
+              "under_odds": -114
             }
           },
           "l5": 5.4,
@@ -50571,23 +50572,23 @@
       "without_star_label": "Home Split",
       "markets": {
         "PTS": {
-          "line": 12.5,
-          "odds": "-110",
+          "line": 16.5,
+          "odds": "-104",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
-          "best_over_line": 12.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
-          "best_under_line": 12.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
+          "best_over_line": 16.5,
+          "best_over_odds": "-104",
+          "best_over_book": "FD",
+          "best_under_line": 16.5,
+          "best_under_odds": "-125",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
-              "over_line": 12.5,
-              "over_odds": -110,
-              "under_line": 12.5,
-              "under_odds": -110
+            "FD": {
+              "over_line": 16.5,
+              "over_odds": -104,
+              "under_line": 16.5,
+              "under_odds": -125
             }
           },
           "l5": 15.0,
@@ -50631,22 +50632,22 @@
         },
         "REB": {
           "line": 5.5,
-          "odds": "-110",
+          "odds": "102",
           "side": "OVER",
-          "best_book": "DK",
-          "line_source": "ROSTER_SEED",
+          "best_book": "FD",
+          "line_source": "ODDS_API",
           "best_over_line": 5.5,
-          "best_over_odds": "-110",
-          "best_over_book": "DK",
+          "best_over_odds": "102",
+          "best_over_book": "FD",
           "best_under_line": 5.5,
-          "best_under_odds": "-110",
-          "best_under_book": "DK",
+          "best_under_odds": "-136",
+          "best_under_book": "FD",
           "books": {
-            "DK": {
+            "FD": {
               "over_line": 5.5,
-              "over_odds": -110,
+              "over_odds": 102,
               "under_line": 5.5,
-              "under_odds": -110
+              "under_odds": -136
             }
           },
           "l5": 5.4,
@@ -55675,23 +55676,23 @@
       "without_star_label": "Away Split",
       "markets": {
         "PTS": {
-          "line": 9.5,
-          "odds": "-108",
+          "line": 12.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 9.5,
-          "best_over_odds": "-108",
-          "best_over_book": "FD",
-          "best_under_line": 9.5,
-          "best_under_odds": "-120",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 12.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 12.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 9.5,
-              "over_odds": -108,
-              "under_line": 9.5,
-              "under_odds": -120
+            "DK": {
+              "over_line": 12.5,
+              "over_odds": -110,
+              "under_line": 12.5,
+              "under_odds": -110
             }
           },
           "l5": 15.0,
@@ -55734,23 +55735,23 @@
           "verdict_33": "LEAN"
         },
         "REB": {
-          "line": 9.5,
-          "odds": "116",
+          "line": 5.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 9.5,
-          "best_over_odds": "116",
-          "best_over_book": "FD",
-          "best_under_line": 9.5,
-          "best_under_odds": "-154",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 5.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 5.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 9.5,
-              "over_odds": 116,
-              "under_line": 9.5,
-              "under_odds": -154
+            "DK": {
+              "over_line": 5.5,
+              "over_odds": -110,
+              "under_line": 5.5,
+              "under_odds": -110
             }
           },
           "l5": 5.4,
@@ -61243,23 +61244,23 @@
       "without_star_label": "Away Split",
       "markets": {
         "PTS": {
-          "line": 13.5,
-          "odds": "-130",
+          "line": 12.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 13.5,
-          "best_over_odds": "-130",
-          "best_over_book": "FD",
-          "best_under_line": 13.5,
-          "best_under_odds": "100",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 12.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 12.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 13.5,
-              "over_odds": -130,
-              "under_line": 13.5,
-              "under_odds": 100
+            "DK": {
+              "over_line": 12.5,
+              "over_odds": -110,
+              "under_line": 12.5,
+              "under_odds": -110
             }
           },
           "l5": 15.0,
@@ -61361,23 +61362,23 @@
           "verdict_33": "LEAN"
         },
         "AST": {
-          "line": 4.5,
-          "odds": "-125",
+          "line": 3.5,
+          "odds": "-110",
           "side": "OVER",
-          "best_book": "FD",
-          "line_source": "ODDS_API",
-          "best_over_line": 4.5,
-          "best_over_odds": "-125",
-          "best_over_book": "FD",
-          "best_under_line": 4.5,
-          "best_under_odds": "-106",
-          "best_under_book": "FD",
+          "best_book": "DK",
+          "line_source": "ROSTER_SEED",
+          "best_over_line": 3.5,
+          "best_over_odds": "-110",
+          "best_over_book": "DK",
+          "best_under_line": 3.5,
+          "best_under_odds": "-110",
+          "best_under_book": "DK",
           "books": {
-            "FD": {
-              "over_line": 4.5,
-              "over_odds": -125,
-              "under_line": 4.5,
-              "under_odds": -106
+            "DK": {
+              "over_line": 3.5,
+              "over_odds": -110,
+              "under_line": 3.5,
+              "under_odds": -110
             }
           },
           "l5": 3.6,
@@ -108761,5 +108762,5 @@
       }
     }
   ],
-  "status_synced_at": "2027-01-01T11:09:25.908679-06:00"
+  "status_synced_at": "2027-01-01T17:27:17.861321-06:00"
 }
